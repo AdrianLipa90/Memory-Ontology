@@ -1,0 +1,1694 @@
+{
+  "scope": "synthetic finite two-path TIR diagnostic, not native execution",
+  "seeds": 128,
+  "candidates_per_seed": 48,
+  "context_mismatch_excluded_per_seed": 8,
+  "affected_per_seed": 12,
+  "budget": 12,
+  "averages": {
+    "geometry": {
+      "affected": 7.515625,
+      "direct_error_sum": 2.690465425903623
+    },
+    "random": {
+      "affected": 3.0546875,
+      "direct_error_sum": 1.656306987200376
+    }
+  },
+  "random_expected_affected": 3,
+  "geometry_wins": 125,
+  "geometry_ties": 2,
+  "unique_questions_with_memory": 12,
+  "unique_questions_without_memory": 1,
+  "max_covariance_error": 1.862440346316549e-15,
+  "shared_bias_control": {
+    "disagreement": 0.0,
+    "direct_error": 0.3
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.8753905448722907
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.4757998411410636
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 1,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.9421616741019654
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5093693204485816
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 2,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.5845953072768566
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.8689851901732646
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 3,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.9117562715054204
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.4406758280781162
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 4,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.8634778663030147
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.932702045284245
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 5,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.7173312176413296
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.8413245737479698
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 6,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.796818384141348
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.7427766699763163
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 7,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.367849917382849
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.8002106487296001
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 8,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.70789103591946
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.8367055362508369
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 9,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 3.000664613210657
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.7770852434267408
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 10,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.14084850895192
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.4982615965366923
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 11,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.4599802960795625
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.3188624770817339
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 12,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.0528047346206653
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.850088980108675
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 13,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.825594273709172
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.872082051798847
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 14,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.571172987869454
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.1873765052024308
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 15,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.577082002078493
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.6887590293069
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 16,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.495499037339302
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7520613782150143
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 17,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.326960585069689
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.8214354330242686
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 18,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.3171418299788495
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.4253316798459394
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 19,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.7186552072221226
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.949187870811191
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 20,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.818707865786821
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6450446708648374
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 21,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.1526778617151034
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.4938112909455643
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 22,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.8813172923205084
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.3404694173569376
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 23,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.3403830009571367
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.4562170080792918
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 24,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.4607370909398236
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.720755095566349
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 25,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.362837039967782
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7130487643867676
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 26,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.82501798891656
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6076347538383116
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 27,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.6250252717919396
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5543952266220395
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 28,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.6536616523554493
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.746290958793604
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 29,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.5765315600264986
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7174006759710398
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 30,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.8596219228465642
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6095704441779057
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 31,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.6125390273240727
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.711049344930687
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 32,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 3.040254628505861
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.7930893692729062
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 33,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.610443740042621
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.9406008176898275
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 34,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.280914971949539
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.4613765643394363
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 35,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.2285500674575482
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.654881483005409
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 36,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.4246570833480927
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.457981462128561
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 37,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.048137816790746
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.721699659530699
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 38,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.740414192510973
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.6262406586436051
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 39,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 3.1578388513118605
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.8935304979125793
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 40,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.9532905549860877
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.7820686187181525
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 41,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.5766953400769705
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5962376697630576
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 42,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 2.8065863128785997
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.6829482889496505
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 43,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.0882892108117614
+      },
+      "random": {
+        "affected": 0,
+        "direct_error_sum": 1.3642436503913178
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 44,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.562582548515664
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.452155807494957
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 45,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.206634776206277
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.4310090776650624
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 46,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.924243506691615
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 2.13969049665391
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 47,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.9080529250388847
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.788601709708786
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 48,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.302503538665085
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.651204595851067
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 49,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.6658466332970323
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.6166117220680405
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 50,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 2.939746591831337
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.4417369879386503
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 51,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.5973959467543786
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.4942830124648332
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 52,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.2038863871524406
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.3232032676463616
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 53,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.460272609525606
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.5474062977278127
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 54,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.563061661420762
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 2.0590794538474655
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 55,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.533801793586838
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6788280419180872
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 56,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.433056161851224
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.584866854305859
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 57,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.6122718588030276
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.404906991028251
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 58,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.9158888934930043
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 2.0024727760422762
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 59,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.7754669101355653
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6983705179502837
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 60,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.4971889116509365
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.4388289011913957
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 61,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.6888655746148293
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.324530571008366
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 62,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.9088072359036334
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.5616307953247126
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 63,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.5241372937702873
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.672676620061699
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 64,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.866593756591234
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.3803764940390117
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 65,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.9624931332590028
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.9586645996611527
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 66,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.6547042363590836
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6911356760565543
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 67,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.438845261979748
+      },
+      "random": {
+        "affected": 6,
+        "direct_error_sum": 1.8134263529621388
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 68,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.9652074280823983
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 2.1453630027898587
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 69,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 3.2821614322772814
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.7349679786768366
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 70,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.176999417205115
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7688371684525626
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 71,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.7916675779968823
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.9619996354390947
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 72,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.6691604396914252
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.5753533021834478
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 73,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 2.8951960098294913
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.61567548750368
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 74,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.8962661199895616
+      },
+      "random": {
+        "affected": 6,
+        "direct_error_sum": 2.148585683764493
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 75,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.6575090044111036
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.5074861533776454
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 76,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.373914368767869
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.470764419420598
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 77,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.9941801560757786
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.4720755807741024
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 78,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.70253847520043
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.4449185189928828
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 79,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.1531207252789555
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.435314629211387
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 80,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.225115251751265
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.3528752681578873
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 81,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.95458029605134
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7011959967820631
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 82,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.877789031306889
+      },
+      "random": {
+        "affected": 6,
+        "direct_error_sum": 2.2900473161453974
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 83,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.5055903305774674
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.7187332053874034
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 84,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.6322085734676883
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.58998928710554
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 85,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.767675568726569
+      },
+      "random": {
+        "affected": 7,
+        "direct_error_sum": 2.368943180168824
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 86,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.7507623633352014
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6344901680591768
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 87,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.456772785594026
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6496269852109322
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 88,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.3233640246316623
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.4989239113350548
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 89,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.6542817908461345
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.415936860882596
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 90,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.17198621920988
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.1772175444756536
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 91,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 2.6317660054097156
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.811845059743009
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 92,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.6620687735313764
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.5171848218981752
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 93,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.301898695090986
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5483360856063375
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 94,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.705777429363728
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.9830496263459898
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 95,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 3.142241833681729
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.689397915718968
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 96,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.436441382960039
+      },
+      "random": {
+        "affected": 0,
+        "direct_error_sum": 1.445643831114385
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 97,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.369783774599289
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5247110035613254
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 98,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.312162865765509
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.7180108507540677
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 99,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.4055926202374764
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.6672640110879047
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 100,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.8428939881445454
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.760206825919124
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 101,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.4270026570933125
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.576857668164079
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 102,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.086925124974226
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 2.2465956912766534
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 103,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.631629125403098
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5735526090343261
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 104,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.1208112200826195
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.5698566966008922
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 105,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.108762936994186
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.8897899604953932
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 106,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.363513206264491
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.4261495060179508
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 107,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 3.188104638023597
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.5757923516220076
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 108,
+      "geometry": {
+        "affected": 4,
+        "direct_error_sum": 2.1537457878744557
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5284927103553219
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 109,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.571791216838914
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.3533379499101486
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 110,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.531081635463019
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.5871747767579256
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 111,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.9048508921643372
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.869113973002569
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 112,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.363080020478895
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.745544066583007
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 113,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.0684663587832604
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 2.0005631057787334
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 114,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 3.0491992745458147
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.5651781489362202
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 115,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.5251686942118474
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.5201467408195697
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 116,
+      "geometry": {
+        "affected": 4,
+        "direct_error_sum": 2.224053522941617
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.2446938300428063
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 117,
+      "geometry": {
+        "affected": 5,
+        "direct_error_sum": 2.2111552667805263
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.49779893916043
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 118,
+      "geometry": {
+        "affected": 7,
+        "direct_error_sum": 2.716148123409559
+      },
+      "random": {
+        "affected": 1,
+        "direct_error_sum": 1.7176638334397152
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 119,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.6160442373022117
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.5161054822776778
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 120,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.3226688106712388
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.6688158212171837
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 121,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.37903146625566
+      },
+      "random": {
+        "affected": 2,
+        "direct_error_sum": 1.6148021713909513
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 122,
+      "geometry": {
+        "affected": 9,
+        "direct_error_sum": 2.4675247512943637
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.8151511335955335
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 123,
+      "geometry": {
+        "affected": 6,
+        "direct_error_sum": 2.563380542697454
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.62109786224592
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 124,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.7000174207775633
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.794167050077481
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 125,
+      "geometry": {
+        "affected": 10,
+        "direct_error_sum": 2.6998922888881696
+      },
+      "random": {
+        "affected": 5,
+        "direct_error_sum": 1.8586977556402522
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 126,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.5120963986145637
+      },
+      "random": {
+        "affected": 4,
+        "direct_error_sum": 1.5734596216379162
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    },
+    {
+      "seed": 127,
+      "geometry": {
+        "affected": 8,
+        "direct_error_sum": 2.6595993497550836
+      },
+      "random": {
+        "affected": 3,
+        "direct_error_sum": 1.676357677837359
+      },
+      "unique_with_memory": 12,
+      "unique_without_memory": 1
+    }
+  ]
+}
