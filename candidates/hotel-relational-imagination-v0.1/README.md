@@ -27,3 +27,9 @@ Use existing PNCS/PNV semantic authority, TIR typed transport, EBRE, GREMLIN and
 - Reproduce from repo root: `python candidates/hotel-relational-imagination-v0.1/test_correction_bridge.py`.
 - Scope and source lineage are explicit synthetic inputs; the primary support flag is a fixture, not a new proof of EBRE Q. A correction appends an event and the active view excludes revoked origin within declared scope. Duplicate delivery is idempotent for this view only, not journal admission. Distinct projections do not prove independent evidence. No cyclic dependency, restoration, physical torsion, native PNV execution, or durable PNAML replay proved by this experiment. No new engine, no main or live AUX change.
 - Local tested source and receipt Git blob identities verified after upload. Next: existing PNV program and actual PNAML journal binding with scoped occurrence semantics.
+
+## v0.4 — NO-GO Zone / negative trajectory memory
+
+- [Source-bound NO-GO contract](../../formalism/hotel-no-go-met-memory-v0.4.md), [finite PNV witness](../../projects/pip-project/native/PIP_NO_GO_SCOPE_WITNESS_V0_4.pnv), [regression tests](../../tests/test_pip_nogo_scope_witness.py).
+- Reuses the existing Library NO-GO overlay (M2/M3/M4/M6/M7/M9/M10/M11 -> M1), EBRE and PNCS/PNAML continuity contract. No new storage, global block, permission, or live phase mapping. A correction alone does not establish a NO-GO. The witness projects a single already admitted active record into a scoped execution exclusion; imaginative paths remain available. Validated supersession retains history.
+- 32 Boolean cases plus an EBRE control are specified as tests; execution pending original PNCS interpreter availability. No green execution receipt yet. Readback of new files is a separate repository check.
