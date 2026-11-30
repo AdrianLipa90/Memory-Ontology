@@ -1,0 +1,57 @@
+--- a/engines/reconstruction/orbital_reconstruction.py
++++ b/engines/reconstruction/orbital_reconstruction.py
+@@ -74,6 +74,9 @@
+ 
+     groups: dict[str, dict[str, Any]] = {}
+     used = 0
++    seen: dict[str, tuple[str, str, float]] = {}
++    collisions: set[str] = set()
++    replayed = 0
+ 
+     for raw in projections:
+         if raw.get("status") not in ADMISSIBLE_PROJECTION_STATUS:
+@@ -95,14 +98,33 @@
+         if not math.isfinite(weight) or weight <= 0:
+             continue
+ 
++        # A replay is not a second projection. OBSERVED and COMMITTED are
++        # admissible lifecycle states of the same projection.
++        payload = (invariant, provenance, weight)
++        if projection_id in seen:
++            if seen[projection_id] != payload:
++                collisions.add(projection_id)
++            else:
++                replayed += 1
++            continue
++        seen[projection_id] = payload
+         used += 1
+         group = groups.setdefault(
+             invariant,
+-            {"invariant": invariant, "support": 0, "weight": 0.0, "projection_ids": []},
++            {"invariant": invariant, "support": 0, "weight": 0.0, "projection_ids": [], "provenance_commitments": set()},
+         )
+         group["support"] += 1
+         group["weight"] += weight
+         group["projection_ids"].append(projection_id)
++        group["provenance_commitments"].add(provenance)
++
++    if collisions:
++        return {
++            "status": "CONFLICT",
++            "reason": "PROJECTION_ID_COLLISION",
++            "collision_ids": sorted(collisions),
++            "used_projections": used,
++        }
+ 
+     if not groups:
+         return {
+@@ -145,6 +167,9 @@
+         "support": best["support"],
+         "weight": best["weight"],
+         "projection_ids": sorted(best["projection_ids"]),
++        "distinct_provenance_commitments": len(best["provenance_commitments"]),
++        "independent_evidence_status": "NOT_ESTABLISHED",
++        "replayed_projections": replayed,
+         "used_projections": used,
+     }
+ 
