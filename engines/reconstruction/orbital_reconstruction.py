@@ -74,6 +74,9 @@ def reconstruct(
 
     groups: dict[str, dict[str, Any]] = {}
     used = 0
+    seen: dict[str, tuple[str, str, float]] = {}
+    collisions: set[str] = set()
+    replayed = 0
 
     for raw in projections:
         if raw.get("status") not in ADMISSIBLE_PROJECTION_STATUS:
@@ -95,14 +98,33 @@ def reconstruct(
         if not math.isfinite(weight) or weight <= 0:
             continue
 
+        # A replay is not a second projection. OBSERVED and COMMITTED are
+        # admissible lifecycle states of the same projection.
+        payload = (invariant, provenance, weight)
+        if projection_id in seen:
+            if seen[projection_id] != payload:
+                collisions.add(projection_id)
+            else:
+                replayed += 1
+            continue
+        seen[projection_id] = payload
         used += 1
         group = groups.setdefault(
             invariant,
-            {"invariant": invariant, "support": 0, "weight": 0.0, "projection_ids": []},
+            {"invariant": invariant, "support": 0, "weight": 0.0, "weights": [], "projection_ids": [], "provenance_commitments": set()},
         )
         group["support"] += 1
-        group["weight"] += weight
+        group["weights"].append(weight)
         group["projection_ids"].append(projection_id)
+        group["provenance_commitments"].add(provenance)
+
+    if collisions:
+        return {
+            "status": "CONFLICT",
+            "reason": "PROJECTION_ID_COLLISION",
+            "collision_ids": sorted(collisions),
+            "used_projections": used,
+        }
 
     if not groups:
         return {
@@ -110,6 +132,12 @@ def reconstruct(
             "support": 0,
             "used_projections": used,
         }
+
+    for group in groups.values():
+        try:
+            group["weight"] = math.fsum(sorted(group["weights"]))
+        except OverflowError as exc:
+            raise ValueError("aggregate projection weight overflow") from exc
 
     ranked = sorted(
         groups.values(),
@@ -126,18 +154,16 @@ def reconstruct(
             "candidate_invariant": best["invariant"],
         }
 
-    if len(ranked) > 1:
-        second = ranked[1]
-        if (
-            second["support"] == best["support"]
-            and math.isclose(second["weight"], best["weight"], rel_tol=0.0, abs_tol=1e-12)
-        ):
-            return {
-                "status": "CONFLICT",
-                "support": best["support"],
-                "used_projections": used,
-                "candidate_invariants": sorted([best["invariant"], second["invariant"]]),
-            }
+    tied = [g["invariant"] for g in ranked
+            if g["support"] == best["support"]
+            and math.isclose(g["weight"], best["weight"], rel_tol=0.0, abs_tol=1e-12)]
+    if len(tied) > 1:
+        return {
+            "status": "CONFLICT",
+            "support": best["support"],
+            "used_projections": used,
+            "candidate_invariants": sorted(tied),
+        }
 
     return {
         "status": "RECONSTRUCTED",
@@ -145,6 +171,9 @@ def reconstruct(
         "support": best["support"],
         "weight": best["weight"],
         "projection_ids": sorted(best["projection_ids"]),
+        "distinct_provenance_commitments": len(best["provenance_commitments"]),
+        "independent_evidence_status": "NOT_ESTABLISHED",
+        "replayed_projections": replayed,
         "used_projections": used,
     }
 
