@@ -1,0 +1,2157 @@
+{
+  "scope": "offline independent finite truth-table audit; original HEB geometry and original/repaired reconstruction actually executed; no PNV execution, no production changes",
+  "source_contract": "https://github.com/AdrianLipa90/Memory-Ontology/blob/main/formalism/euler-bombelli-reflective-extension-v1.0.md",
+  "fixture_assumptions": [
+    "C1 enabled by successful reconstruction, synthetic bridge not native and not evidence of truth",
+    "other three clauses fixed true for the reconstruction intervention",
+    "manually annotated source projections reused from preceding test",
+    "geometry ablation removes labels only; fixed logical domain is unchanged"
+  ],
+  "geometry": {
+    "children": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "phases_rad": [
+      1.5707963267948966,
+      4.71238898038469
+    ],
+    "fs_distance_rad": 1.5707963267948966,
+    "root_squared_error": 2.449293598294706e-16
+  },
+  "masks": [
+    {
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        8,
+        8
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        6,
+        6
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        6,
+        6
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        5,
+        5
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        8,
+        4
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "branches": [
+        false,
+        true
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        []
+      ],
+      "models_by_branch": [
+        6,
+        2
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        6,
+        3
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "branches": [
+        false,
+        true
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        []
+      ],
+      "models_by_branch": [
+        5,
+        2
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        4,
+        8
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        3,
+        6
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "branches": [
+        true,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        2,
+        6
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "branches": [
+        true,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [],
+        [
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        2,
+        5
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "branches": [
+        false,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        4,
+        4
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "branches": [
+        false,
+        true
+      ],
+      "proved": false,
+      "countermodels": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        []
+      ],
+      "models_by_branch": [
+        3,
+        2
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "branches": [
+        true,
+        false
+      ],
+      "proved": false,
+      "countermodels": [
+        [],
+        [
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      ],
+      "models_by_branch": [
+        2,
+        3
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    },
+    {
+      "mask": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "branches": [
+        true,
+        true
+      ],
+      "proved": true,
+      "countermodels": [
+        [],
+        []
+      ],
+      "models_by_branch": [
+        2,
+        2
+      ],
+      "hypothesis_domain": [
+        false,
+        true
+      ]
+    }
+  ],
+  "scenarios": {
+    "two_occurrences": {
+      "original": {
+        "reconstruction": {
+          "status": "RECONSTRUCTED",
+          "invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS",
+          "support": 2,
+          "weight": 2,
+          "projection_ids": [
+            "A",
+            "H"
+          ],
+          "used_projections": 2
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            true
+          ],
+          "proved": true,
+          "countermodels": [
+            [],
+            []
+          ],
+          "models_by_branch": [
+            2,
+            2
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      },
+      "repaired": {
+        "reconstruction": {
+          "status": "RECONSTRUCTED",
+          "invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS",
+          "support": 2,
+          "weight": 2,
+          "projection_ids": [
+            "A",
+            "H"
+          ],
+          "distinct_provenance_commitments": 2,
+          "independent_evidence_status": "NOT_ESTABLISHED",
+          "replayed_projections": 0,
+          "used_projections": 2
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            true
+          ],
+          "proved": true,
+          "countermodels": [
+            [],
+            []
+          ],
+          "models_by_branch": [
+            2,
+            2
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "lost_projection": {
+      "original": {
+        "reconstruction": {
+          "status": "INSUFFICIENT_EVIDENCE",
+          "support": 1,
+          "used_projections": 1,
+          "candidate_invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS"
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            false
+          ],
+          "proved": false,
+          "countermodels": [
+            [],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "models_by_branch": [
+            2,
+            5
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      },
+      "repaired": {
+        "reconstruction": {
+          "status": "INSUFFICIENT_EVIDENCE",
+          "support": 1,
+          "used_projections": 1,
+          "candidate_invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS"
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            false
+          ],
+          "proved": false,
+          "countermodels": [
+            [],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "models_by_branch": [
+            2,
+            5
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "replay_1000": {
+      "original": {
+        "reconstruction": {
+          "status": "RECONSTRUCTED",
+          "invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS",
+          "support": 1000,
+          "weight": 1000,
+          "projection_ids": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "used_projections": 1000
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            true
+          ],
+          "proved": true,
+          "countermodels": [
+            [],
+            []
+          ],
+          "models_by_branch": [
+            2,
+            2
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      },
+      "repaired": {
+        "reconstruction": {
+          "status": "INSUFFICIENT_EVIDENCE",
+          "support": 1,
+          "used_projections": 1,
+          "candidate_invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS"
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            false
+          ],
+          "proved": false,
+          "countermodels": [
+            [],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "models_by_branch": [
+            2,
+            5
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "imagined_support": {
+      "original": {
+        "reconstruction": {
+          "status": "INSUFFICIENT_EVIDENCE",
+          "support": 1,
+          "used_projections": 1,
+          "candidate_invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS"
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            false
+          ],
+          "proved": false,
+          "countermodels": [
+            [],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "models_by_branch": [
+            2,
+            5
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      },
+      "repaired": {
+        "reconstruction": {
+          "status": "INSUFFICIENT_EVIDENCE",
+          "support": 1,
+          "used_projections": 1,
+          "candidate_invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS"
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            false
+          ],
+          "proved": false,
+          "countermodels": [
+            [],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "models_by_branch": [
+            2,
+            5
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    "same_origin_distinct_ids": {
+      "original": {
+        "reconstruction": {
+          "status": "RECONSTRUCTED",
+          "invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS",
+          "support": 2,
+          "weight": 2,
+          "projection_ids": [
+            "A",
+            "A-copy"
+          ],
+          "used_projections": 2
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            true
+          ],
+          "proved": true,
+          "countermodels": [
+            [],
+            []
+          ],
+          "models_by_branch": [
+            2,
+            2
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      },
+      "repaired": {
+        "reconstruction": {
+          "status": "RECONSTRUCTED",
+          "invariant": "SELECTED_EVENT_SHARDS_DAILY_JOURNAL_METRICS",
+          "support": 2,
+          "weight": 2,
+          "projection_ids": [
+            "A",
+            "A-copy"
+          ],
+          "distinct_provenance_commitments": 1,
+          "independent_evidence_status": "NOT_ESTABLISHED",
+          "replayed_projections": 0,
+          "used_projections": 2
+        },
+        "finite_logic_audit": {
+          "mask": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "branches": [
+            true,
+            true
+          ],
+          "proved": true,
+          "countermodels": [
+            [],
+            []
+          ],
+          "models_by_branch": [
+            2,
+            2
+          ],
+          "hypothesis_domain": [
+            false,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "counts": {
+    "masks": 16,
+    "valuations_per_mask": 16,
+    "valuations_total": 256,
+    "proved_masks": 1,
+    "single_premise_ablations_fail": 4,
+    "hypotheses_per_mask": 2
+  },
+  "source_texts_omitted": true
+}
