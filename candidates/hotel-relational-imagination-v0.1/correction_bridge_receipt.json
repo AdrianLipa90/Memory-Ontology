@@ -1,0 +1,26 @@
+{
+  "scope": "offline reconstruction-to-EBRE support fixture; not PNV runtime",
+  "counts": {
+    "states": 128,
+    "revisions": 896,
+    "preserved_supported_conclusions": 944,
+    "withdrawn_conclusions": 267,
+    "unchanged_under_recheck": 711
+  },
+  "controls": {
+    "shared_origin_cascade": true,
+    "scope_isolation": true,
+    "cross_scope_exclusion": true,
+    "replay_exclusion": true,
+    "imagined_exclusion": true,
+    "same_origin_revocation": true,
+    "historical_prefix_preserved": true,
+    "duplicate_correction_view_idempotent": true
+  },
+  "limitations": [
+    "metadata and mapping to support flags explicitly supplied",
+    "reconstructed support is not independent evidence",
+    "append-only tuple fixture, not durable PNAML replay",
+    "finite monotone graph only; no restoration or cyclic dependency semantics"
+  ]
+}
