@@ -1,0 +1,31 @@
+{
+  "scope": "OFFLINE_NUMERICAL_FIXTURE_NOT_NATIVE_PNV_OR_LIVE_PNAML",
+  "source_sha256": "31addb486d2e6fadf9646caff981ea0cb5cc386850265b4a364a2be8605fb8c9",
+  "seed": 20261202,
+  "room_capacity": 1000000000,
+  "logical_qubit_width": 6000000000,
+  "active_rooms": 128,
+  "active_qubits": 768,
+  "cnot_count": 16,
+  "clusters": 112,
+  "explicit_amplitudes": 71680,
+  "max_cluster_width": 12,
+  "wall_seconds_single_run": 0.04558587900010025,
+  "norm_error": 1.63202784619898e-14,
+  "independent_dense_local_max_error": 4.9065389333867974e-18,
+  "inverse_max_error": 4.9065389333867974e-18,
+  "fixture_replay_exact": true,
+  "winding_alias_amplitude_error": 0,
+  "winding_requires_original_metadata": true,
+  "peak_process_rss_mib": 97.640625,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "status": "PASS",
+  "limitations": [
+    "No native transform admitted or executed",
+    "No live PNAML journal or socket replay",
+    "No semantic relation inferred from CNOT",
+    "No automatic cluster splitting",
+    "Single wall-time measurement; no speedup claim"
+  ]
+}
