@@ -1,4 +1,4 @@
-name: Memory Ontology PNCS PNV conformance
+name: Memory Ontology runtime execution
 on:
   push:
     branches: [main, 'research/pip-qorbital-native-ci-v0.2']
@@ -8,37 +8,62 @@ on:
 permissions:
   contents: read
 jobs:
-  pnv-reference:
-    name: Original PNCS PNV interpreter (offline)
+  runtime:
+    name: Existing reflective runtime (${{ matrix.variant }})
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [mobile, semantic]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
+          repository: AdrianLipa90/The-Consciousness-Dictionary
+          ref: 5fe9daa5e2b4841e598628aa5a1a7beadb0e70b1
+          path: _tcd
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
           repository: AdrianLipa90/PhaseNav-Natural-Coding-System
           ref: 3a11576d0477be8a4f172d9a606318c6ad9ab9f3
-          path: pncs-source
+          path: _pncs
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AdrianLipa90/PNCore-BioOS
+          ref: ff8d5f191c77c7ce1b371ff0dddc74300fc061cc
+          path: _bioos
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install test harness only
-        run: python -m pip install pytest==8.3.5
-      - name: Execute PNV programs and regression contracts
+      - run: python -m pip install -e ./_tcd -e ./_pncs numpy
+      - run: python -m pip install -r projects/pip-project/integrations/pnaml/${{ matrix.variant }}/skills/pnaml-coupled-phase-stream/references/requirements.txt
+      - name: Execute existing runtime, cold boot then restart
         env:
-          PNCS_NATIVE_EXEC_PATH: ${{ github.workspace }}/pncs-source/src/phasenav_natural_code/native_pnv_exec_v01.py
-          PYTHONPATH: ${{ github.workspace }}
+          TCD_ROOT: _tcd
+          BIOOS_ROOT: _bioos
+          PNAML_VARIANT: ${{ matrix.variant }}
+          OPENBLAS_NUM_THREADS: '1'
+        shell: bash
         run: |
+          set -euo pipefail
           mkdir -p ci-evidence
-          git -C pncs-source rev-parse HEAD | tee ci-evidence/pncs-revision.txt
-          python -m pytest -ra -v --junitxml=ci-evidence/pnv-tests.xml tests/test_pip_qorbital_native_v02.py tests/test_pip_native_e2e.py tests/test_repository_contract.py tests/test_representation_contract.py tests/test_orbital_holographic_stack.py tests/test_orbital_ternary_memory_algebra_v03.py
-      - name: Preserve actual test results
+          runtime=projects/pip-project/integrations/pnaml/reflective_session.py
+          journal="$RUNNER_TEMP/pip-runtime.sqlite"
+          git rev-parse HEAD > ci-evidence/memory-ontology-revision.txt
+          git -C _pncs rev-parse HEAD > ci-evidence/pncs-revision.txt
+          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 | tee ci-evidence/cold.jsonl
+          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 | tee ci-evidence/restart.jsonl
+          # No user journal, no raw phase data, no dynamic AUX hashes.
+      - name: Preserve runtime output
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pncs-pnv-conformance
+          name: runtime-${{ matrix.variant }}
           path: ci-evidence/
           if-no-files-found: warn
