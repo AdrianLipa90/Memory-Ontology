@@ -1,0 +1,17 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Finite observation witness, no callback, no new authority or runtime gate.
+OP O SOURCE hotel.selected_occurrence
+OP A SOURCE hotel.orbital_address
+OP I SOURCE hotel.causal_index
+OP W SOURCE hotel.winding
+OP S SOURCE hotel.spinor_i_sign
+OP P SOURCE hotel.provenance
+OP LINEAGE COMPOSITION O A I W S P
+OP OBSERVED SOURCE qorbital.observed_lineage
+OP SAME IDENTITY LINEAGE OBSERVED
+OP PROJECTION SOURCE qorbital.observed_projection
+OP RECORD COMPOSITION LINEAGE PROJECTION
+EMIT SAME
+EMIT RECORD
