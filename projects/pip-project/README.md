@@ -46,3 +46,9 @@ Status: source-index integration. The original archive remains in the author's L
 ## Character Depository — incremental V36 integration
 
 [Step 1: exact selected deterministic choice distribution](PIP_CHARACTER_DEPOSIT_STEP_V0_1.md) · [PNV source](native/PIP_CHARACTER_DEPOSIT_STEP_V0_1.pnv). Explicitly scoped immutable observations; no change to live decision policy, memory store or causal clock.
+
+## QOrbital selected-cluster representation — v0.1 candidate (2026-12-02)
+
+[Contract and source mapping](PIP_QORBITAL_SELECTED_CLUSTER_V0_1.md) · [native projection candidate](native/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.pnv) · [lineage observation witness](native/PIP_QORBITAL_LINEAGE_WITNESS_V0_1.pnv) · [executed numerical receipt](benchmarks/PIP_QORBITAL_NUMERICAL_RECEIPT_V0_1.json).
+
+Original QOrbital donor tested with 128 active rooms across a billion-slot address space (six billion logical qubit addresses), 16 disjoint inter-room CNOTs and independent local dense reference. Selected-phase representation only; no semantic-edge-to-CNOT equivalence, no new Hotel, runtime, or transport. Native transform admission, interpreter execution and PNAML producer/receiver binding remain OPEN. Canonical address, full PAUX, winding and occurrence lineage are preserved by the contract, not replaced by the computational slot.
