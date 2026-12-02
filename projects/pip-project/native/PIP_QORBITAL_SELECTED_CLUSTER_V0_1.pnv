@@ -1,0 +1,21 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE INTERNAL_EXECUTION
+# Candidate representation seam; not a second Hotel, new transport or runtime.
+# The named TRANSFORM is proposed, UNBOUND, not yet an admitted PNCS operator.
+OP OCC SOURCE hotel.selected_occurrence
+OP ADDRESS SOURCE hotel.orbital_address
+OP INDEX SOURCE hotel.causal_index
+OP WINDING SOURCE hotel.winding
+OP SIGN SOURCE hotel.spinor_i_sign
+OP PHASE SOURCE paux.phase36_lift
+OP ORIGIN SOURCE hotel.provenance
+OP MAP SOURCE qorbital.selected_room_address_map
+OP STATE SOURCE qorbital.active_cluster_view
+OP ACTION SOURCE qorbital.selected_operation
+OP INPUT COMPOSITION OCC ADDRESS INDEX WINDING SIGN PHASE ORIGIN MAP STATE ACTION
+OP PROJECTION TRANSFORM INPUT qorbital.selected_cluster_projection
+OP LINEAGE COMPOSITION OCC ADDRESS INDEX WINDING SIGN ORIGIN
+OP RESULT COMPOSITION LINEAGE PROJECTION
+EMIT RESULT
+EMIT LINEAGE
