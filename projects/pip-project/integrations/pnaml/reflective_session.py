@@ -41,7 +41,7 @@ class ReflectiveSession:
     reopen from its verified committed events instead of retrying a partial
     in-memory mutation. One writer per explicitly selected session.
     """
-    def __init__(self, journal, tcd_root, variant="mobile", *, seed=42, dt=.01, optical_mode=None):
+    def __init__(self, journal, tcd_root, variant="mobile", *, seed=42, dt=.01, optical_mode=None, qorbital_sector=False):
         refs=activate_sources(variant)
         from coupled_stream import Coupler, Model
         from phasenav_natural_code.native_pnv_exec_v01 import execute_pnv
@@ -63,6 +63,11 @@ class ReflectiveSession:
         if optical_mode is not None:
             self.profile.update(profile="EBRE_OPTICAL_OFFLINE_V1", optical_mode=optical_mode,
                                 photo_pair=[0,18], kick_gain=.05, orbital_coupling_rate=.2)
+        self.qorbital_sector=qorbital_sector
+        self.qorbital_previous=None
+        self.qorbital_count=0
+        if qorbital_sector:
+            self.profile["qorbital_sector"]="SELECTED_OCCURRENCE_PNV_V0_3"
         self.procedure=ProceduralMemoryRuntime("pip-reflective-offline",[
             RouteState("direct",("S","G"),.2),
             RouteState("detour",("S","M","G"),.1)],learning_rate=.2)
@@ -92,6 +97,27 @@ class ReflectiveSession:
 
     def pnv(self,name,data):
         return self.execute((PIP/"native"/name).read_text(),sources=data).emitted
+
+    def _qorbital_project(self, ref, index, kind, outcome):
+        # Host only maps committed occurrence coordinates and supplies selected
+        # immutable observations. Encoding, CNOT, readout and inverse run in PNV.
+        if not self.qorbital_sector:
+            return None
+        prev=self.qorbital_previous or {"ref":PREFIX+"origin","index":0,"kind":"origin","outcome":False}
+        if index != prev["index"]+1:
+            raise RuntimeError("selected occurrence lineage mismatch")
+        result=self.pnv("PIP_QORBITAL_OCCURRENCE_SECTOR_V0_3.pnv",{
+            "occurrence.ref":ref,"occurrence.index":index,"occurrence.kind":kind,
+            "occurrence.outcome":outcome,"previous.ref":prev["ref"],
+            "previous.index":prev["index"],"previous.kind":prev["kind"],
+            "previous.outcome":prev["outcome"],"qorbital.control_address":6*prev["index"],
+            "qorbital.target_address":6*index})
+        return {"record":result["RECORD"],"roundtrip":result["ROUNDTRIP"]}
+
+    def _qorbital_publish(self, ref, index, kind, outcome):
+        if self.qorbital_sector:
+            self.qorbital_previous={"ref":ref,"index":index,"kind":kind,"outcome":outcome}
+            self.qorbital_count+=1
 
     def _rows(self):
         receipt=self.store.verify()
@@ -268,6 +294,8 @@ class ReflectiveSession:
                   "observations":observations,"hotel_index":idx,
                   "collatz":self.collatz,"tag":tag,"character":self.character[:],
                   "tcd_top":rows[0]["term_id"],"pnlf_band":band}
+        if self.qorbital_sector:
+            semantic["qorbital_sector"]=self._qorbital_project(ref,idx,"route_arrival",arrived)
         if replay is not None:
             # Check semantic results before committing the reconstructed view.
             if semantic!=replay["semantic"]:
@@ -284,6 +312,7 @@ class ReflectiveSession:
         self.hotel.advance(ref,generation,sequence)
         if self.hotel.nodes[idx]["node"]!=out["H.NOW"]:
             raise RuntimeError("Hotel linked transition differs from original successor")
+        self._qorbital_publish(ref,idx,"route_arrival",arrived)
         self.theory=deepcopy(cmd["theory"])
         self.episodes+=1
         return {"semantic":semantic,"source_frame":{"generation":generation,"sequence":sequence}}
@@ -333,6 +362,8 @@ class ReflectiveSession:
                   "collatz":self.collatz,"tag":tag,"hotel_index":index,
                   "energy_shift":self._orbital_energy_shift(),
                   "source_coupling_increment":self.last_orbital_increment}
+        if self.qorbital_sector:
+            semantic["qorbital_sector"]=self._qorbital_project(ref,index,"optical_imprint",verified)
         if replay is not None:
             if semantic!=replay["semantic"] or frame["sequence"]!=replay["sequence"]:
                 raise RuntimeError("optical occurrence replay mismatch")
@@ -345,6 +376,7 @@ class ReflectiveSession:
         self.hotel.advance(ref,generation,sequence)
         if self.hotel.now!=index:
             raise RuntimeError("optical Hotel successor mismatch")
+        self._qorbital_publish(ref,index,"optical_imprint",verified)
         self.optical_steps+=1
         return {"semantic":semantic,"source_frame":{"generation":generation,"sequence":sequence}}
 
@@ -421,6 +453,10 @@ class ReflectiveSession:
                 "orbit":[[z.real,z.imag] for z in self.orbit],
                 "theory":deepcopy(self.theory),"next_guide":self.procedure.guide(),
                 "journal":self.store.verify(),"native_host_verified":False}
+        if self.qorbital_sector:
+            result["qorbital_sector"]={"profile":"SELECTED_OCCURRENCE_PNV_V0_3",
+                "occurrences":self.qorbital_count,"last":deepcopy(self.qorbital_previous),
+                "full_cluster_backend_bound":False}
         if self.optical_mode is not None:
             result.update(optical_steps=self.optical_steps,orbital_energy_shift=self._orbital_energy_shift(),
                           optical_mode=self.optical_mode,source_coupling_increment=self.last_orbital_increment)
@@ -446,8 +482,9 @@ def main():
     p.add_argument("--episodes",type=int,default=6)
     p.add_argument("--optical-mode",choices=("coupled","ablated"))
     p.add_argument("--optical-steps",type=int,default=0)
+    p.add_argument("--qorbital-sector",action="store_true",help="Selected immutable occurrence PNV sector")
     a=p.parse_args()
-    with ReflectiveSession(a.journal,a.tcd_root,a.variant,optical_mode=a.optical_mode) as s:
+    with ReflectiveSession(a.journal,a.tcd_root,a.variant,optical_mode=a.optical_mode,qorbital_sector=a.qorbital_sector) as s:
         for i in range(s.episodes,s.episodes+a.episodes):
             print(json.dumps(s.advance(demo_command(i)),allow_nan=False),flush=True)
         for i in range(s.optical_steps,s.optical_steps+a.optical_steps):
