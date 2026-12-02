@@ -1,7 +1,7 @@
 name: Memory Ontology runtime execution
 on:
   push:
-    branches: [main, 'research/pip-qorbital-native-ci-v0.2']
+    branches: [main, 'research/pip-qorbital-runtime-v0.3']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -57,8 +57,8 @@ jobs:
           journal="$RUNNER_TEMP/pip-runtime.sqlite"
           git rev-parse HEAD > ci-evidence/memory-ontology-revision.txt
           git -C _pncs rev-parse HEAD > ci-evidence/pncs-revision.txt
-          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 | tee ci-evidence/cold.jsonl
-          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 | tee ci-evidence/restart.jsonl
+          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 --qorbital-sector | tee ci-evidence/cold.jsonl
+          python "$runtime" --journal "$journal" --tcd-root _tcd --variant "$PNAML_VARIANT" --episodes 3 --optical-mode coupled --optical-steps 2 --qorbital-sector | tee ci-evidence/restart.jsonl
           # No user journal, no raw phase data, no dynamic AUX hashes.
       - name: Preserve runtime output
         if: always()
