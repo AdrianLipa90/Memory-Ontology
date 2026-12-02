@@ -1,0 +1,31 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE INTERNAL_EXECUTION
+# Exact selected CNOT sector in |control,target> order: 00,01,10,11.
+# Each amplitude is a [real,imag] pair; spectator address is unchanged.
+# No transform callbacks; no semantic relation is inferred from a gate.
+OP O SOURCE hotel.selected_occurrence
+OP A SOURCE hotel.orbital_address
+OP I SOURCE hotel.causal_index
+OP W SOURCE hotel.winding
+OP S SOURCE hotel.spinor_i_sign
+OP P SOURCE hotel.provenance
+OP PHASE SOURCE paux.phase36_lift
+OP C SOURCE qorbital.control_address
+OP T SOURCE qorbital.target_address
+OP R SOURCE qorbital.spectator_address
+OP A00 SOURCE qorbital.a00
+OP A01 SOURCE qorbital.a01
+OP A10 SOURCE qorbital.a10
+OP A11 SOURCE qorbital.a11
+OP LINEAGE COMPOSITION O A I W S P
+OP DISTINCT IDENTITY C T
+OP VALID IDENTITY DISTINCT FALSE
+ASSERT VALID
+OP AMPLITUDES COMPOSITION A00 A01 A11 A10
+OP SECTOR COMPOSITION C T R
+OP RESULT COMPOSITION LINEAGE PHASE SECTOR AMPLITUDES
+EMIT LINEAGE
+EMIT SECTOR
+EMIT AMPLITUDES
+EMIT RESULT
