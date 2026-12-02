@@ -259,3 +259,9 @@ The original memory law remains authoritative. Reflective theory branches are hy
 ## Executable unified reflective session
 
 [Run and recovery contract](formalism/euler-bombelli-unified-session.md) · [single entry point](projects/pip-project/integrations/pnaml/reflective_session.py) · [end-to-end acceptance](projects/pip-project/tests/test_pip_reflective_session.py). The offline profile connects the existing PNV graph, GUIDE, original coupled owner, TCD, RDSS, Kepler–Collatz, Character Depository and existing PNAML journal. It is not a live producer binding.
+
+## Pip / QOrbital — selected-cluster representation candidate v0.1
+
+[Source contract](projects/pip-project/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.md) · [native candidate](projects/pip-project/native/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.pnv) · [lineage witness](projects/pip-project/native/PIP_QORBITAL_LINEAGE_WITNESS_V0_1.pnv) · [offline numerical receipt](projects/pip-project/benchmarks/PIP_QORBITAL_NUMERICAL_RECEIPT_V0_1.json).
+
+The finite six-qubit-per-room projection is an optional representation under the existing ontology, not a replacement for the canonical orbital address, causal history, full PAUX or PNAML. Original QOrbital numerical donor PASS on a synthetic selected-room fixture; native transform unbound and execution OPEN. No live deployment or native equivalence claim.
