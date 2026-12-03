@@ -270,3 +270,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ## RDSS Memory–Einstein Field Equations — v0.2 candidate (2026-12-03)
 
 [MEFE v0.2: fluid exchange, linear sector and FLRW diagnostic](formalism/rdss-memory-einstein-field-equations-v0.2.md). Covariant phenomenological stress-energy exchange with a transported accessibility variable; synthetic fourth-order-convergent FLRW constraint and balance checks, with a coupling-off ablation. Not a calibrated physical theory, microscopic thermodynamic closure, full perturbation analysis or native PNCS/PNV execution. Core memory law unchanged.
+
+
+### MEFE v0.3 — projective geometry and Collatz entropy
+
+[Geometric specialization and numerical diagnostic](formalism/rdss-memory-einstein-field-equations-v0.3.md). Conditional exact FS kinetic ratio, finite Collatz entropy and interpolation non-identifiability; synthetic history replay and ablation. No independent physical coupling calibration or native execution.
