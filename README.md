@@ -280,3 +280,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.4 — IDT/RFC clock and gravitational source
 
 [Exact conditional lapse equation, active-source sign and numerical checks](formalism/rdss-memory-einstein-field-equations-v0.4.md). Source crosswalk to IDT 01K and RFC RF-N1; pressure-dependent equal-energy memory comparison and conditional phase-cell energy scaling. Independent matter closure and physical calibration remain open. Upstream theory admission and native PNCS/PNV status unchanged.
+
+
+### MEFE v0.5 — material memory carrier and spatial solutions
+
+[Constitutive carrier, energy balance, TOV and slow-rotation diagnostics](formalism/rdss-memory-einstein-field-equations-v0.5.md). Frozen memory at fixed particle number changes carrier energy, spherical mass and moment of inertia under a chosen EOS; Schwarzschild/Kottler vacuum recovery and linear-in-spin Kerr limit. No physical calibration, full Kerr derivation or native execution.
