@@ -201,3 +201,8 @@ Added archive projection and checkpoint continuation, truth/source-aware consoli
 - Integrate Book I V15 / Pip edition through `projects/pip-project/`: exact source archive locator, 25-chapter navigation index, selected narrative relations and the author's dated Hotel/index clarification.
 - Retain the original A0_TO_HILBERT_NATIVE.pnv byte-for-byte; readback blob matches source aa1eb9aed0a83a346f334c4594028f7e469d16a2.
 - Preserve earlier source editions and their terminology. No native execution, new runtime, user journal mutation, or full ZIP upload is claimed. The original archive remains available in the author's Library.
+
+
+## 2026-12-03 — Cosmological and tensor–scalar correspondence extension
+
+Extended [interdisciplinary isomorphism index](formalism/rdss-interdisciplinary-isomorphism-index-v0.1.md) with ISO-51–62: Minkowski/Hermitian quadratic-space map, inverse-square relational zero and Lambda, Einstein trace and Bianchi identities, semiclassical and FS/Berry bridges, graph U(1) gauge quotient, gravitational memory, information-to-stress mapping, Quipu and predictive history, and the author's mentalism target theorem. Exact mathematical sectors are separated from constitutive hypotheses. No core law change, native runtime changes, or empirical benchmark execution.
