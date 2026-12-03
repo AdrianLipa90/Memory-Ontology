@@ -275,3 +275,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.3 — projective geometry and Collatz entropy
 
 [Geometric specialization and numerical diagnostic](formalism/rdss-memory-einstein-field-equations-v0.3.md). Conditional exact FS kinetic ratio, finite Collatz entropy and interpolation non-identifiability; synthetic history replay and ablation. No independent physical coupling calibration or native execution.
+
+
+### MEFE v0.4 — IDT/RFC clock and gravitational source
+
+[Exact conditional lapse equation, active-source sign and numerical checks](formalism/rdss-memory-einstein-field-equations-v0.4.md). Source crosswalk to IDT 01K and RFC RF-N1; pressure-dependent equal-energy memory comparison and conditional phase-cell energy scaling. Independent matter closure and physical calibration remain open. Upstream theory admission and native PNCS/PNV status unchanged.
