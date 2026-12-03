@@ -290,3 +290,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.6 — phase energy and thermodynamic gate
 
 [Phase-gap identification, detailed balance, exact TOV first variation and diagnostics](formalism/rdss-memory-einstein-field-equations-v0.6.md). A conditional two-level carrier links physical relative phase to energy, and a redshift-weighted mass response is derived and checked. Independent carrier calibration, semantic discrimination and native execution remain open.
+
+
+### MEFE v0.7 — topological memory and curvature coupling
+
+[Holonomy, carrier spectrum and scalar–Gauss–Bonnet decoupling diagnostic](formalism/rdss-memory-einstein-field-equations-v0.7.md). Flat holonomy is not itself a gravitational source; the proposed compact scalar coupling is an optional known-class effective model with new interpretation, uncalibrated coupling and metric backreaction open. No native execution or core law change.
