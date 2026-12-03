@@ -265,3 +265,8 @@ The original memory law remains authoritative. Reflective theory branches are hy
 [Source contract](projects/pip-project/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.md) · [native candidate](projects/pip-project/native/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.pnv) · [lineage witness](projects/pip-project/native/PIP_QORBITAL_LINEAGE_WITNESS_V0_1.pnv) · [offline numerical receipt](projects/pip-project/benchmarks/PIP_QORBITAL_NUMERICAL_RECEIPT_V0_1.json).
 
 The finite six-qubit-per-room projection is an optional representation under the existing ontology, not a replacement for the canonical orbital address, causal history, full PAUX or PNAML. Original QOrbital numerical donor PASS on a synthetic selected-room fixture; native transform unbound and execution OPEN. No live deployment or native equivalence claim.
+
+
+## RDSS Memory–Einstein Field Equations — v0.2 candidate (2026-12-03)
+
+[MEFE v0.2: fluid exchange, linear sector and FLRW diagnostic](formalism/rdss-memory-einstein-field-equations-v0.2.md). Covariant phenomenological stress-energy exchange with a transported accessibility variable; synthetic fourth-order-convergent FLRW constraint and balance checks, with a coupling-off ablation. Not a calibrated physical theory, microscopic thermodynamic closure, full perturbation analysis or native PNCS/PNV execution. Core memory law unchanged.
