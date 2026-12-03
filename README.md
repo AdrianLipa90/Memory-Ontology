@@ -285,3 +285,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.5 — material memory carrier and spatial solutions
 
 [Constitutive carrier, energy balance, TOV and slow-rotation diagnostics](formalism/rdss-memory-einstein-field-equations-v0.5.md). Frozen memory at fixed particle number changes carrier energy, spherical mass and moment of inertia under a chosen EOS; Schwarzschild/Kottler vacuum recovery and linear-in-spin Kerr limit. No physical calibration, full Kerr derivation or native execution.
+
+
+### MEFE v0.6 — phase energy and thermodynamic gate
+
+[Phase-gap identification, detailed balance, exact TOV first variation and diagnostics](formalism/rdss-memory-einstein-field-equations-v0.6.md). A conditional two-level carrier links physical relative phase to energy, and a redshift-weighted mass response is derived and checked. Independent carrier calibration, semantic discrimination and native execution remain open.
