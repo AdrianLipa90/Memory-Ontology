@@ -300,3 +300,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.8 — metric backreaction and geodesics
 
 [Second-order metric, horizon and geodesic observables](formalism/rdss-memory-einstein-field-equations-v0.8.md). Reduced-action derivation independently recovers known scalar–Gauss–Bonnet metric coefficients; exact symbolic residuals and independent quadrature checked. Fixed-boundary perturbative branch has no demonstrated independent static history charge. Physical coupling, time-dependent retention, nonlinear stability and native execution remain open.
+
+
+### MEFE v0.9 — phase dynamics and scalarization threshold
+
+[Linear spectrum, time-domain response and fixed-background pitchfork](formalism/rdss-memory-einstein-field-equations-v0.9.md). Known scalarization threshold recovered; two reflection-related static scalar branches and nonnegative scalar perturbation form on fixed Schwarzschild. Candidate memory bit only: preparation, retention and coupled metric stability remain open; metric need not distinguish reflected phases. No empirical calibration or native execution.
