@@ -1,0 +1,18 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Read cursor is independent of NOW; no clock decrement and no deletion.
+OP NOW SOURCE now.node
+OP TARGET SOURCE request.occurrence_ref
+OP HERE SOURCE request.current_genealogy
+OP THERE SOURCE request.target_genealogy
+OP Q SOURCE request.nonzero_rational
+OP LOOKUP COMPOSITION NOW TARGET
+OP OCCURRENCE TRANSFORM LOOKUP hotel.lookup_occupied_occurrence
+OP GEN_ARGS COMPOSITION HERE THERE
+OP DISTANCE TRANSFORM GEN_ARGS hotel.prefix_ultrametric
+OP ROOM TRANSFORM THERE hotel.euler_room_address
+OP ADELIC TRANSFORM Q hotel.rational_product_invariant
+OP READOUT COMPOSITION OCCURRENCE ROOM DISTANCE ADELIC
+EMIT NOW
+EMIT READOUT

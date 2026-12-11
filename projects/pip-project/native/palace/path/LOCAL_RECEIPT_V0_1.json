@@ -1,0 +1,40 @@
+{
+  "schema": "PIP_HILBERT_PALACE_PATH_LOCAL_RECEIPT_V0_1",
+  "date": "2026-12-11",
+  "parent": "9771aa8a3a89d2e6ea272812989997f737be49db",
+  "scope": "native fixed graph, synthetic occurrence snapshot and independent Collatz seed",
+  "source_blobs": {
+    "kernel": "847b42f49019d4403eb11cfd7c38a887346e7cb2",
+    "graph": "6e59b08e049b617681c5636199f0a33987f3a37f",
+    "test": "c7516b0dfeda95049f162477b627b902fec43cfd",
+    "build": "04575644eef517aaec38f906626678859298a64c"
+  },
+  "counts": {
+    "loop_checks": 72,
+    "nonzero_seeds": 24,
+    "reversal": 24,
+    "gauge": 24,
+    "collatz_histories": 304,
+    "collatz_steps": 9667,
+    "negative": 11,
+    "source_checks": 22
+  },
+  "tests": {
+    "collision": true,
+    "uint64_boundary": true,
+    "pnstore_replay": true,
+    "clean_build": true,
+    "regressions": true
+  },
+  "runtime_libraries": [
+    "libc.so.6",
+    "libm.so.6"
+  ],
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "kepler_dynamics_bound": false,
+  "collatz_phase_causal_binding": false,
+  "production_paux": false,
+  "live": false,
+  "ci": false
+}

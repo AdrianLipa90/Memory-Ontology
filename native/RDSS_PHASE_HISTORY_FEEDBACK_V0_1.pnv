@@ -1,0 +1,16 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# CONTRACT RDSS_PHASE_HISTORY_FEEDBACK_V0_1
+# EXECUTION_STATUS UNVERIFIED_BINDINGS
+# Candidate only: source-owned transforms; no state mutation or new gate.
+# Existing arithmetic Collatz lift remains independent of the coupled candidate.
+OP STATE SOURCE phase_history.state
+OP ETA SOURCE phase_history.eta
+OP EPS SOURCE phase_history.epsilon
+OP LIFT TRANSFORM STATE phase_history.baker
+OP ARGS COMPOSITION LIFT ETA EPS
+OP NEXT TRANSFORM ARGS phase_history.projective_kick
+OP TRACE TRANSFORM NEXT phase_history.history_projection
+EMIT NEXT
+EMIT TRACE

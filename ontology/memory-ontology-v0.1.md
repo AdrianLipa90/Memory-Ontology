@@ -139,3 +139,7 @@ A specific domain model must bind the abstract terms to measurable variables and
 Two observed memory manifestations may be treated as the same underlying memory instance when they preserve a common history-bearing structure under an admissible mapping and retain equivalent causal constraints on future transitions.
 
 The precise equivalence relation is domain-dependent and remains an open item for later versions.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](../formalism/algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.

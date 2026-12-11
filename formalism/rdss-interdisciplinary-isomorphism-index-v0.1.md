@@ -133,3 +133,7 @@ References (external comparative sources, not authorship of RDSS):
 - Gravitational memory and BMS review, https://duetosymmetry.com/pubs/memory-BMS-review/ (see linked paper for full authorship).
 - Kolodrubetz et al., Geometry and non-adiabatic response in quantum and classical systems, Physics Reports (2017), https://doi.org/10.1016/j.physrep.2017.07.001
 - Internal: [TIR contextual relational geometry](tir-contextual-relational-geometry-v0.1.md), [orbital–ternary algebra](orbital-ternary-memory-algebra-v0.3.md), [joint memory/state-space ontology](memory-state-space-ontology-v0.1.md), [Pip Project](../projects/pip-project/README.md). Source of the new author-specific direction: conversation dated 2026-12-03; no claim that these new equations were previously published by the author.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.

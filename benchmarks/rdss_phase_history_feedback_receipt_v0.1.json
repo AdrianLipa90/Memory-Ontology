@@ -1,0 +1,52 @@
+{
+  "scope": "isolated CPU reference; local Python synthetic witness; no native execution",
+  "base_commit": "cefad1484c31b284d48aec18c8935419c578aa60",
+  "reference_sha256": "f1efba2df3f52ef1253b9f706d27d6776a2a4e2af62b4594e2cd587d22059d28",
+  "checks": 45077,
+  "simulation_transitions": 98304,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "count_per_seed": 256,
+  "horizon": 32,
+  "epsilon": 0.25,
+  "kappa": 0.009193150006360484,
+  "derivative_bound": 2.177586090303602,
+  "rows": [
+    {
+      "eta": 0,
+      "mean_one_step_gap": 0,
+      "mean_kick_improvement": 0,
+      "mean_final_action": 0.006157670144689805,
+      "min_kick_improvement": 0
+    },
+    {
+      "eta": 0.02,
+      "mean_one_step_gap": 0.0006427684788675851,
+      "mean_kick_improvement": 0.000022807700457193946,
+      "mean_final_action": 0.005978939422652656,
+      "min_kick_improvement": 4.672511388576161e-13
+    },
+    {
+      "eta": 0.1,
+      "mean_one_step_gap": 0.0032138423943379236,
+      "mean_kick_improvement": 0.00011481160750051503,
+      "mean_final_action": 0.005910817779840057,
+      "min_kick_improvement": 1.0897423255094973e-14
+    },
+    {
+      "eta": 0.2,
+      "mean_one_step_gap": 0.0064276847886758455,
+      "mean_kick_improvement": 0.00022964475049586824,
+      "mean_final_action": 0.00585027739046624,
+      "min_kick_improvement": 1.4303323096691395e-11
+    }
+  ],
+  "limitations": [
+    "summary aggregates across seeds; full replay prints per-seed rows",
+    "float64 horizon limited to 32",
+    "no production benchmark or CI result"
+  ]
+}

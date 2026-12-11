@@ -1,0 +1,418 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Native finite synthetic test graph. No callback or replacement runtime authorized.
+# Inputs A and B: equal active x, different historical y, independently sourced initial states.
+# Run through admitted owner bindings only; no receipt exists until actual execution.
+OP A SOURCE fixture.state_a
+OP B SOURCE fixture.state_b
+OP EPS SOURCE fixture.epsilon
+OP GAIN SOURCE fixture.eta
+OP X_A TRANSFORM A phase_history.active_projection
+OP X_B TRANSFORM B phase_history.active_projection
+OP H_A TRANSFORM A phase_history.history_projection
+OP H_B TRANSFORM B phase_history.history_projection
+OP SAME_X IDENTITY X_A X_B
+OP SAME_H IDENTITY H_A H_B
+OP DIFF_H IDENTITY SAME_H FALSE
+ASSERT SAME_X
+ASSERT DIFF_H
+OP A0.1.L TRANSFORM A phase_history.baker
+OP A0.1.ARGS COMPOSITION A0.1.L 0 EPS
+OP A0.1.NEXT TRANSFORM A0.1.ARGS phase_history.projective_kick
+OP A0.1.X TRANSFORM A0.1.NEXT phase_history.active_projection
+OP A0.2.L TRANSFORM A0.1.NEXT phase_history.baker
+OP A0.2.ARGS COMPOSITION A0.2.L 0 EPS
+OP A0.2.NEXT TRANSFORM A0.2.ARGS phase_history.projective_kick
+OP A0.3.L TRANSFORM A0.2.NEXT phase_history.baker
+OP A0.3.ARGS COMPOSITION A0.3.L 0 EPS
+OP A0.3.NEXT TRANSFORM A0.3.ARGS phase_history.projective_kick
+OP A0.4.L TRANSFORM A0.3.NEXT phase_history.baker
+OP A0.4.ARGS COMPOSITION A0.4.L 0 EPS
+OP A0.4.NEXT TRANSFORM A0.4.ARGS phase_history.projective_kick
+OP A0.5.L TRANSFORM A0.4.NEXT phase_history.baker
+OP A0.5.ARGS COMPOSITION A0.5.L 0 EPS
+OP A0.5.NEXT TRANSFORM A0.5.ARGS phase_history.projective_kick
+OP A0.6.L TRANSFORM A0.5.NEXT phase_history.baker
+OP A0.6.ARGS COMPOSITION A0.6.L 0 EPS
+OP A0.6.NEXT TRANSFORM A0.6.ARGS phase_history.projective_kick
+OP A0.7.L TRANSFORM A0.6.NEXT phase_history.baker
+OP A0.7.ARGS COMPOSITION A0.7.L 0 EPS
+OP A0.7.NEXT TRANSFORM A0.7.ARGS phase_history.projective_kick
+OP A0.8.L TRANSFORM A0.7.NEXT phase_history.baker
+OP A0.8.ARGS COMPOSITION A0.8.L 0 EPS
+OP A0.8.NEXT TRANSFORM A0.8.ARGS phase_history.projective_kick
+OP A0.9.L TRANSFORM A0.8.NEXT phase_history.baker
+OP A0.9.ARGS COMPOSITION A0.9.L 0 EPS
+OP A0.9.NEXT TRANSFORM A0.9.ARGS phase_history.projective_kick
+OP A0.10.L TRANSFORM A0.9.NEXT phase_history.baker
+OP A0.10.ARGS COMPOSITION A0.10.L 0 EPS
+OP A0.10.NEXT TRANSFORM A0.10.ARGS phase_history.projective_kick
+OP A0.11.L TRANSFORM A0.10.NEXT phase_history.baker
+OP A0.11.ARGS COMPOSITION A0.11.L 0 EPS
+OP A0.11.NEXT TRANSFORM A0.11.ARGS phase_history.projective_kick
+OP A0.12.L TRANSFORM A0.11.NEXT phase_history.baker
+OP A0.12.ARGS COMPOSITION A0.12.L 0 EPS
+OP A0.12.NEXT TRANSFORM A0.12.ARGS phase_history.projective_kick
+OP A0.13.L TRANSFORM A0.12.NEXT phase_history.baker
+OP A0.13.ARGS COMPOSITION A0.13.L 0 EPS
+OP A0.13.NEXT TRANSFORM A0.13.ARGS phase_history.projective_kick
+OP A0.14.L TRANSFORM A0.13.NEXT phase_history.baker
+OP A0.14.ARGS COMPOSITION A0.14.L 0 EPS
+OP A0.14.NEXT TRANSFORM A0.14.ARGS phase_history.projective_kick
+OP A0.15.L TRANSFORM A0.14.NEXT phase_history.baker
+OP A0.15.ARGS COMPOSITION A0.15.L 0 EPS
+OP A0.15.NEXT TRANSFORM A0.15.ARGS phase_history.projective_kick
+OP A0.16.L TRANSFORM A0.15.NEXT phase_history.baker
+OP A0.16.ARGS COMPOSITION A0.16.L 0 EPS
+OP A0.16.NEXT TRANSFORM A0.16.ARGS phase_history.projective_kick
+OP A0.17.L TRANSFORM A0.16.NEXT phase_history.baker
+OP A0.17.ARGS COMPOSITION A0.17.L 0 EPS
+OP A0.17.NEXT TRANSFORM A0.17.ARGS phase_history.projective_kick
+OP A0.18.L TRANSFORM A0.17.NEXT phase_history.baker
+OP A0.18.ARGS COMPOSITION A0.18.L 0 EPS
+OP A0.18.NEXT TRANSFORM A0.18.ARGS phase_history.projective_kick
+OP A0.19.L TRANSFORM A0.18.NEXT phase_history.baker
+OP A0.19.ARGS COMPOSITION A0.19.L 0 EPS
+OP A0.19.NEXT TRANSFORM A0.19.ARGS phase_history.projective_kick
+OP A0.20.L TRANSFORM A0.19.NEXT phase_history.baker
+OP A0.20.ARGS COMPOSITION A0.20.L 0 EPS
+OP A0.20.NEXT TRANSFORM A0.20.ARGS phase_history.projective_kick
+OP A0.21.L TRANSFORM A0.20.NEXT phase_history.baker
+OP A0.21.ARGS COMPOSITION A0.21.L 0 EPS
+OP A0.21.NEXT TRANSFORM A0.21.ARGS phase_history.projective_kick
+OP A0.22.L TRANSFORM A0.21.NEXT phase_history.baker
+OP A0.22.ARGS COMPOSITION A0.22.L 0 EPS
+OP A0.22.NEXT TRANSFORM A0.22.ARGS phase_history.projective_kick
+OP A0.23.L TRANSFORM A0.22.NEXT phase_history.baker
+OP A0.23.ARGS COMPOSITION A0.23.L 0 EPS
+OP A0.23.NEXT TRANSFORM A0.23.ARGS phase_history.projective_kick
+OP A0.24.L TRANSFORM A0.23.NEXT phase_history.baker
+OP A0.24.ARGS COMPOSITION A0.24.L 0 EPS
+OP A0.24.NEXT TRANSFORM A0.24.ARGS phase_history.projective_kick
+OP A0.25.L TRANSFORM A0.24.NEXT phase_history.baker
+OP A0.25.ARGS COMPOSITION A0.25.L 0 EPS
+OP A0.25.NEXT TRANSFORM A0.25.ARGS phase_history.projective_kick
+OP A0.26.L TRANSFORM A0.25.NEXT phase_history.baker
+OP A0.26.ARGS COMPOSITION A0.26.L 0 EPS
+OP A0.26.NEXT TRANSFORM A0.26.ARGS phase_history.projective_kick
+OP A0.27.L TRANSFORM A0.26.NEXT phase_history.baker
+OP A0.27.ARGS COMPOSITION A0.27.L 0 EPS
+OP A0.27.NEXT TRANSFORM A0.27.ARGS phase_history.projective_kick
+OP A0.28.L TRANSFORM A0.27.NEXT phase_history.baker
+OP A0.28.ARGS COMPOSITION A0.28.L 0 EPS
+OP A0.28.NEXT TRANSFORM A0.28.ARGS phase_history.projective_kick
+OP A0.29.L TRANSFORM A0.28.NEXT phase_history.baker
+OP A0.29.ARGS COMPOSITION A0.29.L 0 EPS
+OP A0.29.NEXT TRANSFORM A0.29.ARGS phase_history.projective_kick
+OP A0.30.L TRANSFORM A0.29.NEXT phase_history.baker
+OP A0.30.ARGS COMPOSITION A0.30.L 0 EPS
+OP A0.30.NEXT TRANSFORM A0.30.ARGS phase_history.projective_kick
+OP A0.31.L TRANSFORM A0.30.NEXT phase_history.baker
+OP A0.31.ARGS COMPOSITION A0.31.L 0 EPS
+OP A0.31.NEXT TRANSFORM A0.31.ARGS phase_history.projective_kick
+OP A0.32.L TRANSFORM A0.31.NEXT phase_history.baker
+OP A0.32.ARGS COMPOSITION A0.32.L 0 EPS
+OP A0.32.NEXT TRANSFORM A0.32.ARGS phase_history.projective_kick
+EMIT A0.32.NEXT
+OP B0.1.L TRANSFORM B phase_history.baker
+OP B0.1.ARGS COMPOSITION B0.1.L 0 EPS
+OP B0.1.NEXT TRANSFORM B0.1.ARGS phase_history.projective_kick
+OP B0.1.X TRANSFORM B0.1.NEXT phase_history.active_projection
+OP B0.2.L TRANSFORM B0.1.NEXT phase_history.baker
+OP B0.2.ARGS COMPOSITION B0.2.L 0 EPS
+OP B0.2.NEXT TRANSFORM B0.2.ARGS phase_history.projective_kick
+OP B0.3.L TRANSFORM B0.2.NEXT phase_history.baker
+OP B0.3.ARGS COMPOSITION B0.3.L 0 EPS
+OP B0.3.NEXT TRANSFORM B0.3.ARGS phase_history.projective_kick
+OP B0.4.L TRANSFORM B0.3.NEXT phase_history.baker
+OP B0.4.ARGS COMPOSITION B0.4.L 0 EPS
+OP B0.4.NEXT TRANSFORM B0.4.ARGS phase_history.projective_kick
+OP B0.5.L TRANSFORM B0.4.NEXT phase_history.baker
+OP B0.5.ARGS COMPOSITION B0.5.L 0 EPS
+OP B0.5.NEXT TRANSFORM B0.5.ARGS phase_history.projective_kick
+OP B0.6.L TRANSFORM B0.5.NEXT phase_history.baker
+OP B0.6.ARGS COMPOSITION B0.6.L 0 EPS
+OP B0.6.NEXT TRANSFORM B0.6.ARGS phase_history.projective_kick
+OP B0.7.L TRANSFORM B0.6.NEXT phase_history.baker
+OP B0.7.ARGS COMPOSITION B0.7.L 0 EPS
+OP B0.7.NEXT TRANSFORM B0.7.ARGS phase_history.projective_kick
+OP B0.8.L TRANSFORM B0.7.NEXT phase_history.baker
+OP B0.8.ARGS COMPOSITION B0.8.L 0 EPS
+OP B0.8.NEXT TRANSFORM B0.8.ARGS phase_history.projective_kick
+OP B0.9.L TRANSFORM B0.8.NEXT phase_history.baker
+OP B0.9.ARGS COMPOSITION B0.9.L 0 EPS
+OP B0.9.NEXT TRANSFORM B0.9.ARGS phase_history.projective_kick
+OP B0.10.L TRANSFORM B0.9.NEXT phase_history.baker
+OP B0.10.ARGS COMPOSITION B0.10.L 0 EPS
+OP B0.10.NEXT TRANSFORM B0.10.ARGS phase_history.projective_kick
+OP B0.11.L TRANSFORM B0.10.NEXT phase_history.baker
+OP B0.11.ARGS COMPOSITION B0.11.L 0 EPS
+OP B0.11.NEXT TRANSFORM B0.11.ARGS phase_history.projective_kick
+OP B0.12.L TRANSFORM B0.11.NEXT phase_history.baker
+OP B0.12.ARGS COMPOSITION B0.12.L 0 EPS
+OP B0.12.NEXT TRANSFORM B0.12.ARGS phase_history.projective_kick
+OP B0.13.L TRANSFORM B0.12.NEXT phase_history.baker
+OP B0.13.ARGS COMPOSITION B0.13.L 0 EPS
+OP B0.13.NEXT TRANSFORM B0.13.ARGS phase_history.projective_kick
+OP B0.14.L TRANSFORM B0.13.NEXT phase_history.baker
+OP B0.14.ARGS COMPOSITION B0.14.L 0 EPS
+OP B0.14.NEXT TRANSFORM B0.14.ARGS phase_history.projective_kick
+OP B0.15.L TRANSFORM B0.14.NEXT phase_history.baker
+OP B0.15.ARGS COMPOSITION B0.15.L 0 EPS
+OP B0.15.NEXT TRANSFORM B0.15.ARGS phase_history.projective_kick
+OP B0.16.L TRANSFORM B0.15.NEXT phase_history.baker
+OP B0.16.ARGS COMPOSITION B0.16.L 0 EPS
+OP B0.16.NEXT TRANSFORM B0.16.ARGS phase_history.projective_kick
+OP B0.17.L TRANSFORM B0.16.NEXT phase_history.baker
+OP B0.17.ARGS COMPOSITION B0.17.L 0 EPS
+OP B0.17.NEXT TRANSFORM B0.17.ARGS phase_history.projective_kick
+OP B0.18.L TRANSFORM B0.17.NEXT phase_history.baker
+OP B0.18.ARGS COMPOSITION B0.18.L 0 EPS
+OP B0.18.NEXT TRANSFORM B0.18.ARGS phase_history.projective_kick
+OP B0.19.L TRANSFORM B0.18.NEXT phase_history.baker
+OP B0.19.ARGS COMPOSITION B0.19.L 0 EPS
+OP B0.19.NEXT TRANSFORM B0.19.ARGS phase_history.projective_kick
+OP B0.20.L TRANSFORM B0.19.NEXT phase_history.baker
+OP B0.20.ARGS COMPOSITION B0.20.L 0 EPS
+OP B0.20.NEXT TRANSFORM B0.20.ARGS phase_history.projective_kick
+OP B0.21.L TRANSFORM B0.20.NEXT phase_history.baker
+OP B0.21.ARGS COMPOSITION B0.21.L 0 EPS
+OP B0.21.NEXT TRANSFORM B0.21.ARGS phase_history.projective_kick
+OP B0.22.L TRANSFORM B0.21.NEXT phase_history.baker
+OP B0.22.ARGS COMPOSITION B0.22.L 0 EPS
+OP B0.22.NEXT TRANSFORM B0.22.ARGS phase_history.projective_kick
+OP B0.23.L TRANSFORM B0.22.NEXT phase_history.baker
+OP B0.23.ARGS COMPOSITION B0.23.L 0 EPS
+OP B0.23.NEXT TRANSFORM B0.23.ARGS phase_history.projective_kick
+OP B0.24.L TRANSFORM B0.23.NEXT phase_history.baker
+OP B0.24.ARGS COMPOSITION B0.24.L 0 EPS
+OP B0.24.NEXT TRANSFORM B0.24.ARGS phase_history.projective_kick
+OP B0.25.L TRANSFORM B0.24.NEXT phase_history.baker
+OP B0.25.ARGS COMPOSITION B0.25.L 0 EPS
+OP B0.25.NEXT TRANSFORM B0.25.ARGS phase_history.projective_kick
+OP B0.26.L TRANSFORM B0.25.NEXT phase_history.baker
+OP B0.26.ARGS COMPOSITION B0.26.L 0 EPS
+OP B0.26.NEXT TRANSFORM B0.26.ARGS phase_history.projective_kick
+OP B0.27.L TRANSFORM B0.26.NEXT phase_history.baker
+OP B0.27.ARGS COMPOSITION B0.27.L 0 EPS
+OP B0.27.NEXT TRANSFORM B0.27.ARGS phase_history.projective_kick
+OP B0.28.L TRANSFORM B0.27.NEXT phase_history.baker
+OP B0.28.ARGS COMPOSITION B0.28.L 0 EPS
+OP B0.28.NEXT TRANSFORM B0.28.ARGS phase_history.projective_kick
+OP B0.29.L TRANSFORM B0.28.NEXT phase_history.baker
+OP B0.29.ARGS COMPOSITION B0.29.L 0 EPS
+OP B0.29.NEXT TRANSFORM B0.29.ARGS phase_history.projective_kick
+OP B0.30.L TRANSFORM B0.29.NEXT phase_history.baker
+OP B0.30.ARGS COMPOSITION B0.30.L 0 EPS
+OP B0.30.NEXT TRANSFORM B0.30.ARGS phase_history.projective_kick
+OP B0.31.L TRANSFORM B0.30.NEXT phase_history.baker
+OP B0.31.ARGS COMPOSITION B0.31.L 0 EPS
+OP B0.31.NEXT TRANSFORM B0.31.ARGS phase_history.projective_kick
+OP B0.32.L TRANSFORM B0.31.NEXT phase_history.baker
+OP B0.32.ARGS COMPOSITION B0.32.L 0 EPS
+OP B0.32.NEXT TRANSFORM B0.32.ARGS phase_history.projective_kick
+EMIT B0.32.NEXT
+OP A1.1.L TRANSFORM A phase_history.baker
+OP A1.1.ARGS COMPOSITION A1.1.L GAIN EPS
+OP A1.1.NEXT TRANSFORM A1.1.ARGS phase_history.projective_kick
+OP A1.1.X TRANSFORM A1.1.NEXT phase_history.active_projection
+OP A1.2.L TRANSFORM A1.1.NEXT phase_history.baker
+OP A1.2.ARGS COMPOSITION A1.2.L GAIN EPS
+OP A1.2.NEXT TRANSFORM A1.2.ARGS phase_history.projective_kick
+OP A1.3.L TRANSFORM A1.2.NEXT phase_history.baker
+OP A1.3.ARGS COMPOSITION A1.3.L GAIN EPS
+OP A1.3.NEXT TRANSFORM A1.3.ARGS phase_history.projective_kick
+OP A1.4.L TRANSFORM A1.3.NEXT phase_history.baker
+OP A1.4.ARGS COMPOSITION A1.4.L GAIN EPS
+OP A1.4.NEXT TRANSFORM A1.4.ARGS phase_history.projective_kick
+OP A1.5.L TRANSFORM A1.4.NEXT phase_history.baker
+OP A1.5.ARGS COMPOSITION A1.5.L GAIN EPS
+OP A1.5.NEXT TRANSFORM A1.5.ARGS phase_history.projective_kick
+OP A1.6.L TRANSFORM A1.5.NEXT phase_history.baker
+OP A1.6.ARGS COMPOSITION A1.6.L GAIN EPS
+OP A1.6.NEXT TRANSFORM A1.6.ARGS phase_history.projective_kick
+OP A1.7.L TRANSFORM A1.6.NEXT phase_history.baker
+OP A1.7.ARGS COMPOSITION A1.7.L GAIN EPS
+OP A1.7.NEXT TRANSFORM A1.7.ARGS phase_history.projective_kick
+OP A1.8.L TRANSFORM A1.7.NEXT phase_history.baker
+OP A1.8.ARGS COMPOSITION A1.8.L GAIN EPS
+OP A1.8.NEXT TRANSFORM A1.8.ARGS phase_history.projective_kick
+OP A1.9.L TRANSFORM A1.8.NEXT phase_history.baker
+OP A1.9.ARGS COMPOSITION A1.9.L GAIN EPS
+OP A1.9.NEXT TRANSFORM A1.9.ARGS phase_history.projective_kick
+OP A1.10.L TRANSFORM A1.9.NEXT phase_history.baker
+OP A1.10.ARGS COMPOSITION A1.10.L GAIN EPS
+OP A1.10.NEXT TRANSFORM A1.10.ARGS phase_history.projective_kick
+OP A1.11.L TRANSFORM A1.10.NEXT phase_history.baker
+OP A1.11.ARGS COMPOSITION A1.11.L GAIN EPS
+OP A1.11.NEXT TRANSFORM A1.11.ARGS phase_history.projective_kick
+OP A1.12.L TRANSFORM A1.11.NEXT phase_history.baker
+OP A1.12.ARGS COMPOSITION A1.12.L GAIN EPS
+OP A1.12.NEXT TRANSFORM A1.12.ARGS phase_history.projective_kick
+OP A1.13.L TRANSFORM A1.12.NEXT phase_history.baker
+OP A1.13.ARGS COMPOSITION A1.13.L GAIN EPS
+OP A1.13.NEXT TRANSFORM A1.13.ARGS phase_history.projective_kick
+OP A1.14.L TRANSFORM A1.13.NEXT phase_history.baker
+OP A1.14.ARGS COMPOSITION A1.14.L GAIN EPS
+OP A1.14.NEXT TRANSFORM A1.14.ARGS phase_history.projective_kick
+OP A1.15.L TRANSFORM A1.14.NEXT phase_history.baker
+OP A1.15.ARGS COMPOSITION A1.15.L GAIN EPS
+OP A1.15.NEXT TRANSFORM A1.15.ARGS phase_history.projective_kick
+OP A1.16.L TRANSFORM A1.15.NEXT phase_history.baker
+OP A1.16.ARGS COMPOSITION A1.16.L GAIN EPS
+OP A1.16.NEXT TRANSFORM A1.16.ARGS phase_history.projective_kick
+OP A1.17.L TRANSFORM A1.16.NEXT phase_history.baker
+OP A1.17.ARGS COMPOSITION A1.17.L GAIN EPS
+OP A1.17.NEXT TRANSFORM A1.17.ARGS phase_history.projective_kick
+OP A1.18.L TRANSFORM A1.17.NEXT phase_history.baker
+OP A1.18.ARGS COMPOSITION A1.18.L GAIN EPS
+OP A1.18.NEXT TRANSFORM A1.18.ARGS phase_history.projective_kick
+OP A1.19.L TRANSFORM A1.18.NEXT phase_history.baker
+OP A1.19.ARGS COMPOSITION A1.19.L GAIN EPS
+OP A1.19.NEXT TRANSFORM A1.19.ARGS phase_history.projective_kick
+OP A1.20.L TRANSFORM A1.19.NEXT phase_history.baker
+OP A1.20.ARGS COMPOSITION A1.20.L GAIN EPS
+OP A1.20.NEXT TRANSFORM A1.20.ARGS phase_history.projective_kick
+OP A1.21.L TRANSFORM A1.20.NEXT phase_history.baker
+OP A1.21.ARGS COMPOSITION A1.21.L GAIN EPS
+OP A1.21.NEXT TRANSFORM A1.21.ARGS phase_history.projective_kick
+OP A1.22.L TRANSFORM A1.21.NEXT phase_history.baker
+OP A1.22.ARGS COMPOSITION A1.22.L GAIN EPS
+OP A1.22.NEXT TRANSFORM A1.22.ARGS phase_history.projective_kick
+OP A1.23.L TRANSFORM A1.22.NEXT phase_history.baker
+OP A1.23.ARGS COMPOSITION A1.23.L GAIN EPS
+OP A1.23.NEXT TRANSFORM A1.23.ARGS phase_history.projective_kick
+OP A1.24.L TRANSFORM A1.23.NEXT phase_history.baker
+OP A1.24.ARGS COMPOSITION A1.24.L GAIN EPS
+OP A1.24.NEXT TRANSFORM A1.24.ARGS phase_history.projective_kick
+OP A1.25.L TRANSFORM A1.24.NEXT phase_history.baker
+OP A1.25.ARGS COMPOSITION A1.25.L GAIN EPS
+OP A1.25.NEXT TRANSFORM A1.25.ARGS phase_history.projective_kick
+OP A1.26.L TRANSFORM A1.25.NEXT phase_history.baker
+OP A1.26.ARGS COMPOSITION A1.26.L GAIN EPS
+OP A1.26.NEXT TRANSFORM A1.26.ARGS phase_history.projective_kick
+OP A1.27.L TRANSFORM A1.26.NEXT phase_history.baker
+OP A1.27.ARGS COMPOSITION A1.27.L GAIN EPS
+OP A1.27.NEXT TRANSFORM A1.27.ARGS phase_history.projective_kick
+OP A1.28.L TRANSFORM A1.27.NEXT phase_history.baker
+OP A1.28.ARGS COMPOSITION A1.28.L GAIN EPS
+OP A1.28.NEXT TRANSFORM A1.28.ARGS phase_history.projective_kick
+OP A1.29.L TRANSFORM A1.28.NEXT phase_history.baker
+OP A1.29.ARGS COMPOSITION A1.29.L GAIN EPS
+OP A1.29.NEXT TRANSFORM A1.29.ARGS phase_history.projective_kick
+OP A1.30.L TRANSFORM A1.29.NEXT phase_history.baker
+OP A1.30.ARGS COMPOSITION A1.30.L GAIN EPS
+OP A1.30.NEXT TRANSFORM A1.30.ARGS phase_history.projective_kick
+OP A1.31.L TRANSFORM A1.30.NEXT phase_history.baker
+OP A1.31.ARGS COMPOSITION A1.31.L GAIN EPS
+OP A1.31.NEXT TRANSFORM A1.31.ARGS phase_history.projective_kick
+OP A1.32.L TRANSFORM A1.31.NEXT phase_history.baker
+OP A1.32.ARGS COMPOSITION A1.32.L GAIN EPS
+OP A1.32.NEXT TRANSFORM A1.32.ARGS phase_history.projective_kick
+EMIT A1.32.NEXT
+OP B1.1.L TRANSFORM B phase_history.baker
+OP B1.1.ARGS COMPOSITION B1.1.L GAIN EPS
+OP B1.1.NEXT TRANSFORM B1.1.ARGS phase_history.projective_kick
+OP B1.1.X TRANSFORM B1.1.NEXT phase_history.active_projection
+OP B1.2.L TRANSFORM B1.1.NEXT phase_history.baker
+OP B1.2.ARGS COMPOSITION B1.2.L GAIN EPS
+OP B1.2.NEXT TRANSFORM B1.2.ARGS phase_history.projective_kick
+OP B1.3.L TRANSFORM B1.2.NEXT phase_history.baker
+OP B1.3.ARGS COMPOSITION B1.3.L GAIN EPS
+OP B1.3.NEXT TRANSFORM B1.3.ARGS phase_history.projective_kick
+OP B1.4.L TRANSFORM B1.3.NEXT phase_history.baker
+OP B1.4.ARGS COMPOSITION B1.4.L GAIN EPS
+OP B1.4.NEXT TRANSFORM B1.4.ARGS phase_history.projective_kick
+OP B1.5.L TRANSFORM B1.4.NEXT phase_history.baker
+OP B1.5.ARGS COMPOSITION B1.5.L GAIN EPS
+OP B1.5.NEXT TRANSFORM B1.5.ARGS phase_history.projective_kick
+OP B1.6.L TRANSFORM B1.5.NEXT phase_history.baker
+OP B1.6.ARGS COMPOSITION B1.6.L GAIN EPS
+OP B1.6.NEXT TRANSFORM B1.6.ARGS phase_history.projective_kick
+OP B1.7.L TRANSFORM B1.6.NEXT phase_history.baker
+OP B1.7.ARGS COMPOSITION B1.7.L GAIN EPS
+OP B1.7.NEXT TRANSFORM B1.7.ARGS phase_history.projective_kick
+OP B1.8.L TRANSFORM B1.7.NEXT phase_history.baker
+OP B1.8.ARGS COMPOSITION B1.8.L GAIN EPS
+OP B1.8.NEXT TRANSFORM B1.8.ARGS phase_history.projective_kick
+OP B1.9.L TRANSFORM B1.8.NEXT phase_history.baker
+OP B1.9.ARGS COMPOSITION B1.9.L GAIN EPS
+OP B1.9.NEXT TRANSFORM B1.9.ARGS phase_history.projective_kick
+OP B1.10.L TRANSFORM B1.9.NEXT phase_history.baker
+OP B1.10.ARGS COMPOSITION B1.10.L GAIN EPS
+OP B1.10.NEXT TRANSFORM B1.10.ARGS phase_history.projective_kick
+OP B1.11.L TRANSFORM B1.10.NEXT phase_history.baker
+OP B1.11.ARGS COMPOSITION B1.11.L GAIN EPS
+OP B1.11.NEXT TRANSFORM B1.11.ARGS phase_history.projective_kick
+OP B1.12.L TRANSFORM B1.11.NEXT phase_history.baker
+OP B1.12.ARGS COMPOSITION B1.12.L GAIN EPS
+OP B1.12.NEXT TRANSFORM B1.12.ARGS phase_history.projective_kick
+OP B1.13.L TRANSFORM B1.12.NEXT phase_history.baker
+OP B1.13.ARGS COMPOSITION B1.13.L GAIN EPS
+OP B1.13.NEXT TRANSFORM B1.13.ARGS phase_history.projective_kick
+OP B1.14.L TRANSFORM B1.13.NEXT phase_history.baker
+OP B1.14.ARGS COMPOSITION B1.14.L GAIN EPS
+OP B1.14.NEXT TRANSFORM B1.14.ARGS phase_history.projective_kick
+OP B1.15.L TRANSFORM B1.14.NEXT phase_history.baker
+OP B1.15.ARGS COMPOSITION B1.15.L GAIN EPS
+OP B1.15.NEXT TRANSFORM B1.15.ARGS phase_history.projective_kick
+OP B1.16.L TRANSFORM B1.15.NEXT phase_history.baker
+OP B1.16.ARGS COMPOSITION B1.16.L GAIN EPS
+OP B1.16.NEXT TRANSFORM B1.16.ARGS phase_history.projective_kick
+OP B1.17.L TRANSFORM B1.16.NEXT phase_history.baker
+OP B1.17.ARGS COMPOSITION B1.17.L GAIN EPS
+OP B1.17.NEXT TRANSFORM B1.17.ARGS phase_history.projective_kick
+OP B1.18.L TRANSFORM B1.17.NEXT phase_history.baker
+OP B1.18.ARGS COMPOSITION B1.18.L GAIN EPS
+OP B1.18.NEXT TRANSFORM B1.18.ARGS phase_history.projective_kick
+OP B1.19.L TRANSFORM B1.18.NEXT phase_history.baker
+OP B1.19.ARGS COMPOSITION B1.19.L GAIN EPS
+OP B1.19.NEXT TRANSFORM B1.19.ARGS phase_history.projective_kick
+OP B1.20.L TRANSFORM B1.19.NEXT phase_history.baker
+OP B1.20.ARGS COMPOSITION B1.20.L GAIN EPS
+OP B1.20.NEXT TRANSFORM B1.20.ARGS phase_history.projective_kick
+OP B1.21.L TRANSFORM B1.20.NEXT phase_history.baker
+OP B1.21.ARGS COMPOSITION B1.21.L GAIN EPS
+OP B1.21.NEXT TRANSFORM B1.21.ARGS phase_history.projective_kick
+OP B1.22.L TRANSFORM B1.21.NEXT phase_history.baker
+OP B1.22.ARGS COMPOSITION B1.22.L GAIN EPS
+OP B1.22.NEXT TRANSFORM B1.22.ARGS phase_history.projective_kick
+OP B1.23.L TRANSFORM B1.22.NEXT phase_history.baker
+OP B1.23.ARGS COMPOSITION B1.23.L GAIN EPS
+OP B1.23.NEXT TRANSFORM B1.23.ARGS phase_history.projective_kick
+OP B1.24.L TRANSFORM B1.23.NEXT phase_history.baker
+OP B1.24.ARGS COMPOSITION B1.24.L GAIN EPS
+OP B1.24.NEXT TRANSFORM B1.24.ARGS phase_history.projective_kick
+OP B1.25.L TRANSFORM B1.24.NEXT phase_history.baker
+OP B1.25.ARGS COMPOSITION B1.25.L GAIN EPS
+OP B1.25.NEXT TRANSFORM B1.25.ARGS phase_history.projective_kick
+OP B1.26.L TRANSFORM B1.25.NEXT phase_history.baker
+OP B1.26.ARGS COMPOSITION B1.26.L GAIN EPS
+OP B1.26.NEXT TRANSFORM B1.26.ARGS phase_history.projective_kick
+OP B1.27.L TRANSFORM B1.26.NEXT phase_history.baker
+OP B1.27.ARGS COMPOSITION B1.27.L GAIN EPS
+OP B1.27.NEXT TRANSFORM B1.27.ARGS phase_history.projective_kick
+OP B1.28.L TRANSFORM B1.27.NEXT phase_history.baker
+OP B1.28.ARGS COMPOSITION B1.28.L GAIN EPS
+OP B1.28.NEXT TRANSFORM B1.28.ARGS phase_history.projective_kick
+OP B1.29.L TRANSFORM B1.28.NEXT phase_history.baker
+OP B1.29.ARGS COMPOSITION B1.29.L GAIN EPS
+OP B1.29.NEXT TRANSFORM B1.29.ARGS phase_history.projective_kick
+OP B1.30.L TRANSFORM B1.29.NEXT phase_history.baker
+OP B1.30.ARGS COMPOSITION B1.30.L GAIN EPS
+OP B1.30.NEXT TRANSFORM B1.30.ARGS phase_history.projective_kick
+OP B1.31.L TRANSFORM B1.30.NEXT phase_history.baker
+OP B1.31.ARGS COMPOSITION B1.31.L GAIN EPS
+OP B1.31.NEXT TRANSFORM B1.31.ARGS phase_history.projective_kick
+OP B1.32.L TRANSFORM B1.31.NEXT phase_history.baker
+OP B1.32.ARGS COMPOSITION B1.32.L GAIN EPS
+OP B1.32.NEXT TRANSFORM B1.32.ARGS phase_history.projective_kick
+EMIT B1.32.NEXT
+OP CONTROL IDENTITY A0.1.X B0.1.X
+OP COUPLED_EQUAL IDENTITY A1.1.X B1.1.X
+OP CAUSAL_DIFFERENCE IDENTITY COUPLED_EQUAL FALSE
+ASSERT CONTROL
+ASSERT CAUSAL_DIFFERENCE
+EMIT CONTROL
+EMIT CAUSAL_DIFFERENCE

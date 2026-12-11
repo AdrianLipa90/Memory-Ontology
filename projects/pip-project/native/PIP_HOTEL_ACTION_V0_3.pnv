@@ -1,0 +1,30 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Candidate program: one selected existing occurrence, no history mutation.
+# Every TRANSFORM name is a requested source binding, NOT an admitted registry entry.
+OP NOW SOURCE now.node
+OP ACTIVE SOURCE now.active_state
+OP CURSOR SOURCE request.occurrence_ref
+OP REQ SOURCE request.room_genealogy
+OP CONTEXT SOURCE request.context
+OP ETA SOURCE phase_history.eta
+OP EPS SOURCE phase_history.epsilon
+OP LOOKUP_ARGS COMPOSITION NOW CURSOR
+OP MEMORY TRANSFORM LOOKUP_ARGS hotel.lookup_occupied_occurrence
+OP ROOM_ARGS COMPOSITION MEMORY REQ
+OP ROOM TRANSFORM ROOM_ARGS hotel.room_projection
+OP REL_ARGS COMPOSITION ACTIVE MEMORY ROOM CONTEXT
+OP RELATION TRANSFORM REL_ARGS hotel.relative_phase
+OP PROJECTION_ARGS COMPOSITION RELATION EPS
+OP PROJECTION TRANSFORM PROJECTION_ARGS hotel.real_projective_action
+OP LIFT_ARGS COMPOSITION ACTIVE MEMORY CONTEXT
+OP STATE TRANSFORM LIFT_ARGS hotel.phase_history_state
+OP LIFT TRANSFORM STATE phase_history.baker
+OP KICK_ARGS COMPOSITION LIFT ETA EPS
+OP NEXT TRANSFORM KICK_ARGS phase_history.projective_kick
+OP TRACE TRANSFORM NEXT phase_history.history_projection
+OP PROPOSAL COMPOSITION NOW CURSOR MEMORY ROOM RELATION PROJECTION NEXT TRACE CONTEXT
+EMIT PROPOSAL
+EMIT NEXT
+EMIT PROJECTION

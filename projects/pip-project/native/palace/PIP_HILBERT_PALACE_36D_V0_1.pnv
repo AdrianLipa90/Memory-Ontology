@@ -1,0 +1,22 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Bounded local lowering. Owner occurrence and exact phase payloads stay separate.
+OP SNAP SOURCE hotel.snapshot
+OP TARGET SOURCE request.occurrence_ref
+OP ETA SOURCE phase_history.eta
+OP EPS SOURCE phase_history.epsilon
+OP NOW TRANSFORM SNAP hotel.snapshot_now
+OP LOOKUP COMPOSITION SNAP TARGET
+OP MEMORY TRANSFORM LOOKUP hotel.lookup_occupied_occurrence
+OP ROOM TRANSFORM MEMORY hotel.room_projection
+OP CURRENT_ROOM TRANSFORM NOW hotel.room_projection
+OP ROOMS COMPOSITION CURRENT_ROOM ROOM
+OP DISTANCE TRANSFORM ROOMS hotel.prefix_ultrametric
+OP PAIR COMPOSITION NOW MEMORY
+OP RELATION TRANSFORM PAIR tir.overlap36
+OP ARGS COMPOSITION PAIR RELATION ETA EPS
+OP NEXT TRANSFORM ARGS tir.projective_memory_step36
+OP NEXT_RELATION TRANSFORM NEXT tir.proposal_relation36
+OP VIEW COMPOSITION NOW MEMORY ROOM DISTANCE RELATION NEXT NEXT_RELATION
+EMIT VIEW

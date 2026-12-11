@@ -50,3 +50,7 @@ Resolve source KAKU and RADICAL identities via exact PNCS/PNV authoring, bind on
 ## Follow-up v0.2
 
 [PNCS Memory Grammar and PNLF integration](pncs-memory-pnlf-integration-v0.2.md) links the pre-existing native semantic grammar, exact CLX2 source terms, orbital/liminal memory and a callback-free PNV observation gate. Two new PNCS source candidates and one PNV gate; native admission/execution remains open. Includes the migration ledger for the 12 earlier Python diagnostic files.
+
+## Native Hotel v0.3 — 2026-12-11
+
+[Program and binding ledger](../projects/pip-project/PIP_HOTEL_NATIVE_PROGRAM_V0_3.md). New source uses only PNCS/PNV, with the earlier newly added CPU reference retained in Git history, not the active tree. Native registry admission and runtime execution are OPEN.

@@ -1,0 +1,31 @@
+palace_store_fixture.S: OK
+test_palace_store.sh: OK
+<codec>/src/pnv_native.S: OK
+<BioOS>/pnstore_media.S: OK
+palace_native.S: OK
+palace_fixture.S: OK
+PIP_HILBERT_PALACE_36D_V0_1.pnv: OK
+browser_native.S: OK
+RDSSG_MACHINE_FIELD_V0_1.pnv: OK
+hotel_cycle_native.S: OK
+hotel_feedback_native.S: OK
+PIP_HOTEL_SIMULATION_V0_3.pnv: OK
+PIP_HOTEL_ADVANCE_V0_3.pnv: OK
+PIP_HOTEL_OCCURRENCE_CYCLE_V0_4.pnv: OK
+PASS empty PNStore image
+PASS process reopen, immutable prefix and exact phase bytes at generation 1
+PASS process reopen, immutable prefix and exact phase bytes at generation 2
+PASS process reopen, immutable prefix and exact phase bytes at generation 3
+PASS process reopen, immutable prefix and exact phase bytes at generation 4
+PASS process reopen, immutable prefix and exact phase bytes at generation 5
+PASS restored full 36D proposal is byte-identical
+PASS distinct persisted occurrences of same object affect recall
+PASS no-memory-intervention control
+PASS historical and current exactly-once replay
+PASS durable prepared tail is not visible as NOW
+PASS separate realized event extends lineage
+PASS recall and proposal after independently realized event
+PASS fallback from corrupted newest state at offset 1024
+PASS fallback from corrupted newest state at offset 24743
+PASS 15-generation upstream capacity, immutable prefix
+PALACE_STORE_TEST_GROUPS=16 PASS; NEGATIVE=12 PASS

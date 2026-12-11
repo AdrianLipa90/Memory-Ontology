@@ -1,0 +1,19 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Finite owner-supplied serial path; explicit cyclic closure; independent integer seed.
+OP SNAP SOURCE hotel.snapshot
+OP START SOURCE request.occurrence_ref
+OP ORIENTATION SOURCE request.loop_orientation
+OP SEED SOURCE collatz.state
+OP STEPS SOURCE collatz.horizon
+OP PATH_ARGS COMPOSITION SNAP START ORIENTATION
+OP PATH TRANSFORM PATH_ARGS hotel.ordered_occurrence_loop
+OP HOLONOMY TRANSFORM PATH tir.bargmann_loop36
+OP C_ARGS COMPOSITION SEED STEPS
+OP HISTORY TRANSFORM C_ARGS collatz.shortened_retained_history
+OP INVERSE TRANSFORM HISTORY collatz.shortened_inverse_history
+OP ROUNDTRIP IDENTITY SEED INVERSE
+ASSERT ROUNDTRIP
+OP VIEW COMPOSITION PATH HOLONOMY HISTORY ROUNDTRIP
+EMIT VIEW

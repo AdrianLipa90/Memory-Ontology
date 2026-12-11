@@ -1,0 +1,42 @@
+{
+  "schema": "PIP_HILBERT_PALACE_36D_LOCAL_RECEIPT_V0_1",
+  "date": "2026-12-11",
+  "parent": "3aac50f519c4a924ab3a8fbf6d31a07c4c5fbe5c",
+  "scope": "local x86-64 AVX2 fixed-graph numeric proposal; synthetic snapshots only",
+  "source_blobs": {
+    "kernel": "277d4cc1ba4fd5ee775ad98d8faf8d9400e35c2e",
+    "graph": "0a4adc40fd8aa4aacd037df67823e0ed9ba4025b",
+    "fixture": "70e7792a4891aae4fd87a713128f29e42415b2f1",
+    "test": "b12a1369477357c3a572e6457e4bc63c5ef515ef",
+    "build": "bbbab90df24938bb48c0a6205b964f1655deb7ba"
+  },
+  "browser_commit": "ffe941ad4222ae211027acdf3827e15a3744bfda",
+  "counts": {
+    "fixtures": 113,
+    "lane_comparisons": 4068,
+    "matched_interventions": 16,
+    "common_rephasings": 16,
+    "negative": 12,
+    "browser": 18,
+    "browser_negative": 8,
+    "room_prefix": 128,
+    "causal_replay": 5,
+    "advance": 2,
+    "hotel_negative": 16,
+    "feedback": 96,
+    "feedback_assertions": 384,
+    "feedback_transitions": 12288,
+    "feedback_negative": 12,
+    "legacy": 32,
+    "codec": 23
+  },
+  "build_exit": 0,
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "real_paux_binding": false,
+  "canonical_admission": false,
+  "durable_write": false,
+  "live": false,
+  "ci": false,
+  "full_palace": false
+}

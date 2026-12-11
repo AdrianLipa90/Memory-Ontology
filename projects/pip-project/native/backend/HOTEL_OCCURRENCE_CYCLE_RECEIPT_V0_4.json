@@ -1,0 +1,41 @@
+{
+  "schema": "HOTEL_NATIVE_OCCURRENCE_CYCLE_RECEIPT_V0_4",
+  "date": "2026-12-11",
+  "base": "1cb0203fe6b0e648eddb78e1c24b37b6212b0b4c",
+  "scope": "local fixed graph bounded synthetic snapshot; no production or persistence",
+  "source_blobs": {
+    "cycle": "d797ab2858b6d9a276e4a8977b62d83028d1d4ea",
+    "graph": "a6c12a76b72ba7466992c1bf86f2091cdededbed",
+    "test": "1f0fd6794384a2026c4bf97972b15955c9ce1817",
+    "fixture": "f990d53f01506865b6d10137cb2c08f65643e7b2",
+    "build": "a5009d8343b8d0408f78436a00e266b67f072117",
+    "advance": "607ae3dd123fcff3e85edda1641edf0ead9af388"
+  },
+  "binary_sha256": "75220899f46c5c7c5856ee7dd102040884939bfa6af16f445505dff10b5312fc",
+  "counts": {
+    "room_prefix": 128,
+    "causal_replay_groups": 5,
+    "advance_groups": 2,
+    "negative": 16,
+    "feedback_fixtures": 96,
+    "feedback_transitions": 12288,
+    "feedback_assertions": 384,
+    "feedback_negative": 12,
+    "legacy": 32,
+    "codec": 23
+  },
+  "sample": {
+    "now": 4,
+    "object_token": 101,
+    "eta": 0.1,
+    "epsilon": 0.25,
+    "occurrence_0_next_x": 0.24716546215307883,
+    "occurrence_2_next_x": 0.24908804618576333,
+    "control_both": 0.25
+  },
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "durable_write": false,
+  "native_live": false,
+  "canonical_registry": false
+}
