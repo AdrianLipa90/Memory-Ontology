@@ -52,3 +52,7 @@ Historical CPU receipt from prior revision retained as historical evidence; the 
 ## Native occurrence cycle v0.4 — 2026-12-11
 
 [Bounded native snapshot integration and test receipt](native/backend/HOTEL_OCCURRENCE_CYCLE_V0_4.md). The new fixed graph composes occupied occurrence lookup, Euler address/angle, prefix metric, explicit CP1 phase projection and feedback. The unchanged ADVANCE graph executes as a separate value transition. Local fixture PASS does not establish production producer, semantic phase, registry, or persistence.
+
+## Hilbert Memory Palace — 36D native proposal bridge
+
+[Palace integration and local evidence](native/palace/README.md). Reuses the existing browser/Hotel dispatch and source TIR 36-phase overlap plus inverse-FS gradient. Local synthetic snapshot proposal only; owner registry, actual PAUX, semantic recall and durable admission remain open.
