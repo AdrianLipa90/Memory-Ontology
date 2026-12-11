@@ -44,3 +44,7 @@ The pinned [PNCS native contract](https://github.com/AdrianLipa90/PhaseNav-Natur
 The simulation fixture must supply matched x, different y and nonzero eta in the declared domain, chosen to yield distinct first-step action (e.g. x=1/8, y_A=1/8, y_B=3/8, epsilon=1/4, eta=1/10). Check control equality, active divergence, prefix and adelic identities, inverse base baker, source occurrence continuity, no mutation on recall, independently recomputed potential descent and exact lineage/restart. Add preregistered multi-seed native runs only after binding. Do not claim superiority in semantic recall from synthetic coupling alone.
 
 Historical CPU receipt from prior revision retained as historical evidence; the active candidate contains no newly introduced Python program.
+
+## Native fixed-graph execution addendum — 2026-12-11
+
+[Local backend binding and receipt](native/backend/README.md). Four phase_history.* numeric transforms have now executed in the fixed native CP1 simulation (96/96 fixtures); the earlier not-executed statements above describe the previous revision. This is not general PNCS registry admission or live Hotel execution. All hotel.* source/occurrence bindings and full PNCS composition remain open.

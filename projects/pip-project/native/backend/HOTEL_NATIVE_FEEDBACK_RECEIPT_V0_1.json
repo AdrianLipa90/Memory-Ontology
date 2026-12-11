@@ -1,0 +1,65 @@
+{
+  "schema": "HOTEL_NATIVE_FEEDBACK_RECEIPT_V0_1",
+  "date": "2026-12-11",
+  "scope": "local fixed graph native lowering only; no canonical admission",
+  "parent_commit": "51b3c4f9a65cd34b99f92413faad61ec96c707fc",
+  "pnv_blob": "8154a192eedc58603e2a1e53020d55f36a37fd02",
+  "pnv_sha256": "b9fd8f0f9d57a05d2980da77757f2303a4530e7e93878ada9786e96a8a2b8a6e",
+  "backend_blob": "36c9e8e7c650c10803007fa4e3a9e3e2486661e9",
+  "backend_sha256": "4d5bdcc070d574299bbc3fd12d2ddf5d8ca0193f2f88ae73ab12c8b3be7fda19",
+  "binary_sha256": "19670d0aa4d81cbd2a2d07ab3fc2b9c7b94fd822dbbbabfeacbc4e0020449d57",
+  "test_blob": "d1ee585371264adbc00a91b4eb1bff4de6ecf264",
+  "donor_original_sha256": "63dc3eaab17c88c6160ca87bc116e997983d4c88db015193495e8c696a6794a9",
+  "original_new_graph_exit": 23,
+  "fixture": {
+    "xA": 0.125,
+    "yA": 0.125,
+    "xB": 0.125,
+    "yB": 0.375,
+    "epsilon": 0.25,
+    "eta": 0.1
+  },
+  "sample": [
+    {
+      "arm": "A0",
+      "first_x": 0.25,
+      "final_x": 0,
+      "final_y": 9.604264050722122e-10
+    },
+    {
+      "arm": "B0",
+      "first_x": 0.25,
+      "final_x": 0,
+      "final_y": 1.0186340659856796e-9
+    },
+    {
+      "arm": "A1",
+      "first_x": 0.24716546215307883,
+      "final_x": 0.2729204323160286,
+      "final_y": 0.20862525518168695
+    },
+    {
+      "arm": "B1",
+      "first_x": 0.24908804618576333,
+      "final_x": 0.28252489369286377,
+      "final_y": 0.718499301088741
+    }
+  ],
+  "test_summary": {
+    "fixtures_pass": 96,
+    "fixtures_total": 96,
+    "graph_assertions": 384,
+    "transitions": 12288,
+    "negative_pass": 12,
+    "negative_total": 12,
+    "legacy_pass": 32,
+    "legacy_total": 32,
+    "codec_pass": 23,
+    "codec_total": 23
+  },
+  "native_live": false,
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "canonical_admission": false,
+  "full_hotel_execution": false
+}
