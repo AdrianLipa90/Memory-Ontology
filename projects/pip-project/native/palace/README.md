@@ -42,3 +42,7 @@ Bind actual registered KAKU/RADICAL and PNCS program units, source owner checkpo
 ## Isolated PNStore persistence witness
 
 [Native fixture adapter, pinned build and evidence](store/README.md). Existing PNStore media core persists and recovers exact synthetic Palace rows, with identical proposal replay after process reopen. Production PAUX authentication, resident ADMIT and restart remain open.
+
+## Native path and holonomy witness
+
+[Path source, build and evidence](path/README.md). Native retained shortened Collatz history and 36D Bargmann loop measurement, with exact recomputation after PNStore fixture restore. No causal identification between the two readouts or full Kepler orbital binding. No Python/JS runtime.
