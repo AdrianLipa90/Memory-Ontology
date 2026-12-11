@@ -1358,3 +1358,7 @@ The repository then makes that principle executable through a layered architectu
 At the audited baseline all retained feature branches are already represented on \`main\`. The independently reconstructed executable surface is byte-identical to the repository artifacts, and the complete current local suite passes 123/123 tests.
 
 This makes the repository a coherent formal and executable memory stack in which retained state, path history, provenance, representation and behavioral equivalence are explicitly separated and mechanically tested.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](formalism/algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.

@@ -31,3 +31,7 @@ Expansion of active phase and contraction of a history coordinate can coexist in
 See [reference witness](../native/IMAGINARY_COLLATZ_HISTORY_V0_1.pnv) and [receipt](../benchmarks/imaginary_collatz_history_lift_receipt.json).
 
 **Native migration:** the linked PNV candidate replaces the active prototype source; historical benchmark execution was not PNV. See [migration contract](pncs-pnv-native-migration-v0.1.md) for original source lineage and open native bindings.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.

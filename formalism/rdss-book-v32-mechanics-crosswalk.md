@@ -52,3 +52,7 @@ The pinned [CIEL orbital foundation specification](https://github.com/AdrianLipa
 ### Validation scope
 
 Source-mapped functions and unit-test files committed; independent JS ring witness executed. Python suite, existing repository-wide tests, and GPU/native QHTRI not run in this pass. Remaining work includes typed irreversible/ reversible learning events, source score derivation, full metric dynamics, vectorized transport and later chapter mechanics.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.

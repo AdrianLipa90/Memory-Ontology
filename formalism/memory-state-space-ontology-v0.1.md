@@ -110,3 +110,7 @@ Reference priorities:
 - [CPU feedback](../benchmarks/pnaml_closed_loop_memory_fixture_receipt.json), [classical correspondence](../benchmarks/pnaml_classical_isomorphism_receipt.json), [metastability](../benchmarks/pnaml_memory_metastability_receipt.json), [reduction](../benchmarks/pnaml_mori_zwanzig_receipt.json), [observability](../benchmarks/pnaml_observability_cognitive_receipt.json): prior recorded model experiments, not rerun by this integration. Constructed bistability is not spontaneous HTRI consolidation. Source model diagnostics are not physical or semantic validation.
 
 The integration is a candidate extension of Memory Ontology, not a change to the TIR/RDSS canon, native PNAML runtime or physical interpretation. No physical mass/energy equivalence or consciousness claim. A state-space description must be substrate-neutral at the ontology layer; concrete metric and constitutive laws are representation- and domain-dependent.
+
+## Additive research cross-reference — 2026-12-11
+
+See [algebraic-phase, adelic and causal-history feedback v0.1](algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.
