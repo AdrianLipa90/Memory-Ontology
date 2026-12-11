@@ -48,3 +48,7 @@ Historical CPU receipt from prior revision retained as historical evidence; the 
 ## Native fixed-graph execution addendum — 2026-12-11
 
 [Local backend binding and receipt](native/backend/README.md). Four phase_history.* numeric transforms have now executed in the fixed native CP1 simulation (96/96 fixtures); the earlier not-executed statements above describe the previous revision. This is not general PNCS registry admission or live Hotel execution. All hotel.* source/occurrence bindings and full PNCS composition remain open.
+
+## Native occurrence cycle v0.4 — 2026-12-11
+
+[Bounded native snapshot integration and test receipt](native/backend/HOTEL_OCCURRENCE_CYCLE_V0_4.md). The new fixed graph composes occupied occurrence lookup, Euler address/angle, prefix metric, explicit CP1 phase projection and feedback. The unchanged ADVANCE graph executes as a separate value transition. Local fixture PASS does not establish production producer, semantic phase, registry, or persistence.

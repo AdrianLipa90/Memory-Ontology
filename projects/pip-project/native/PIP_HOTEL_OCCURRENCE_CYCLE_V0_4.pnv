@@ -1,0 +1,32 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Bounded native occurrence snapshot lowering; no storage or effect authority.
+OP SNAP SOURCE hotel.snapshot
+OP TARGET SOURCE request.occurrence_ref
+OP ETA SOURCE phase_history.eta
+OP EPS SOURCE phase_history.epsilon
+OP NOW TRANSFORM SNAP hotel.snapshot_now
+OP LOOKUP COMPOSITION SNAP TARGET
+OP MEMORY TRANSFORM LOOKUP hotel.lookup_occupied_occurrence
+OP ROOM TRANSFORM MEMORY hotel.room_projection
+OP CURRENT_ROOM TRANSFORM NOW hotel.room_projection
+OP ROOMS COMPOSITION CURRENT_ROOM ROOM
+OP DISTANCE TRANSFORM ROOMS hotel.prefix_ultrametric
+OP PAIR COMPOSITION NOW MEMORY
+OP RELATION TRANSFORM PAIR hotel.relative_phase
+OP PROJECT_ARGS COMPOSITION RELATION EPS
+OP PROJECTION TRANSFORM PROJECT_ARGS hotel.real_projective_action
+OP STATE TRANSFORM PAIR hotel.phase_history_state
+OP LIFT TRANSFORM STATE phase_history.baker
+OP KICK_ARGS COMPOSITION LIFT ETA EPS
+OP NEXT TRANSFORM KICK_ARGS phase_history.projective_kick
+OP HISTORY TRANSFORM NEXT phase_history.history_projection
+EMIT NOW
+EMIT MEMORY
+EMIT ROOM
+EMIT DISTANCE
+EMIT RELATION
+EMIT PROJECTION
+EMIT NEXT
+EMIT HISTORY
