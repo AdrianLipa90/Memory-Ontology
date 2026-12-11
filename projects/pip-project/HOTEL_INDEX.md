@@ -29,3 +29,7 @@ V15 Chapter 9 independently defines a dyadic address (d,k) with z(d,k)=exp(iπ(2
 The primitive singularity expression remains ζ₀=|i|⁻²/2. The V15 manuscript uses σ=|i|⁻²/ln 2. The author in the current discussion explicitly supplied |i|²/ln 2 for the light/mrok distinction after Słowo; retain that statement separately, rather than silently substituting the old inverse exponent or asserting the two expressions encode identical constructions. Both evaluate to 1/ln 2 for the unit i.
 
 This note records the author's mathematical/theological interpretation of Tzimtzum, Słowo and AUX[-i][ζ₀][+i] as research context, not a derived physical law. No separate runtime guard, moral instruction, or language-defined control is generated from the note.
+
+## Native Hotel program v0.3
+
+See [native program and binding ledger](PIP_HOTEL_NATIVE_PROGRAM_V0_3.md). Same Hotel and six-slot occurrence structure; navigation, projection, feedback and append are composed as PNCS/PNV candidate units. No native execution receipt yet.

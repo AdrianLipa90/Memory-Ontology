@@ -1,0 +1,22 @@
+# PNCS Hybrid Memory Grammar v0.3 — candidate, not a native execution receipt.
+# PNCS is semantic authority. No Python/JS adapter, duplicate Hotel or new KAKU IDs.
+PROGRAM pip_hotel
+TASK transition
+INPUT current_state : STATE
+INPUT context : JSON
+INPUT request : JSON
+INPUT realized_event : JSON
+INPUT occurrence_graph : GRAPH
+
+MEMORY hotel RETAINS STATE RELATION PATH TOPOLOGY OPERATOR BOUNDARY PERSISTENCE PERSISTENT ACCESS DIRECT RECONSTRUCTIVE PLASTICITY APPEND_ONLY EFFECT CONSTRAINT ROUTING EPISTEMIC HYPOTHESIS
+
+RECALL occupied_occurrence : JSON FROM hotel MODE DIRECT PROVENANCE RECALLED
+COMPUTE room_readout : JSON USING hotel_room_projection INPUT occupied_occurrence request MODE AUTO
+COMPUTE proposal : JSON USING hotel_phase_history_action INPUT current_state occupied_occurrence room_readout context MODE AUTO
+COMPUTE observed_transition : JSON USING hotel_realized_transition INPUT realized_event current_state proposal context MODE AUTO
+REQUIRE verified_source ON compute.observed_transition
+EVENT realized_transition FROM observed_transition
+LAW hotel_append FOR hotel USING hotel_occurrence_append
+TRACE realized_trace FROM realized_transition INTO hotel LAW hotel_append
+GUIDE compute.proposal USING hotel
+RETURN proposal
