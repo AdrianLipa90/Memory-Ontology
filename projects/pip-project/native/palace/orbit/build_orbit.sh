@@ -8,11 +8,12 @@ sha256sum -c <<'SUMS'
 e16cdf583f8b4cce319b8fe57b7029816e0a230939b94320a266d44b404202a5  PIP_HILBERT_PALACE_ORBIT_V0_1.pnv
 9b2f92414360157d3b9015cd439515fdf603c760321e7142f8e28a11f57da3ef  orbit_fixture.S
 78cb10da5603d18a7287b8a8a2c36d78f5c3bbe6d0ccea3a5d187511b56bacdf  test_orbit.sh
+11fe1a43693157f540d98c53c1e326f7ba701e2026bab0fa49009ed0a34b5e5f  test_kepler_return.sh
 SUMS
 echo "63dc3eaab17c88c6160ca87bc116e997983d4c88db015193495e8c696a6794a9  $DONOR/src/pnv_native.S" | sha256sum -c -
 echo "5dd000bae23a111d3d396a0d78f668707be6a5b3e4e0f18cbb20d0666b384e4a  $STORE" | sha256sum -c -
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
-cp palace_orbit_native.S PIP_HILBERT_PALACE_ORBIT_V0_1.pnv orbit_fixture.S test_orbit.sh "$T/"
+cp palace_orbit_native.S PIP_HILBERT_PALACE_ORBIT_V0_1.pnv orbit_fixture.S test_orbit.sh test_kepler_return.sh "$T/"
 cd "$PALACE"
 sha256sum -c <<'SUMS'
 384c7e30c5956057dfa095371739bcc30f376178caeca1f9f2c52baf7edad147  palace_native.S
@@ -46,6 +47,7 @@ sed '/^main:$/a\  cmp edi,4\n  jne .Lorbit_check\n  jmp path_dispatch\n.Lorbit_c
 cc -O2 -no-pie -Wl,-z,relro,-z,now -x assembler -o pnv-avx2-orbit donor_extended.S palace_orbit_native.S -lm
 cc -O2 -no-pie -Wl,-z,relro,-z,now -o palace-store-fixture palace_store_fixture.S "$STORE"
 bash test_orbit.sh "$T/palace-store-fixture"
+bash test_kepler_return.sh
 cp pnv-avx2-orbit pnv-avx2-path
 cp pnv-avx2-orbit pnv-avx2-palace
 cp pnv-avx2-orbit pnv-avx2-browser
