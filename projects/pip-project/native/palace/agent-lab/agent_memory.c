@@ -1,0 +1,55 @@
+/* Local operational experiment: original PNStore media + finite PNCS TRACE/GUIDE.
+ * Not a canonical PNCAP admission, live AUX, or general command executor. */
+#define _GNU_SOURCE
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <fcntl.h>
+#include <unistd.h>
+#include <sys/file.h>
+#include <sys/stat.h>
+#include <openssl/sha.h>
+#include <errno.h>
+extern int pnstore_format(void*,uint64_t),pnstore_verify_super(void*,uint64_t),pnstore_validate_extent(void*,uint32_t);
+extern uint64_t pnstore_recover(void*),pnstore_publish_head(void*,uint64_t,uint32_t);
+extern void prepare(void*,const void*,const void*,const void*,uint64_t,uint64_t*);
+static unsigned char media[65536];
+static const char *ops[]={"field","palace","path","orbit","store"};
+static const char *routes[]={"a-pnterm","b-direct"};
+/* Local immutable receipt: no semantic phase encoding, no actual checkpoint ID. */
+struct event {uint64_t id,op,route,result; unsigned char receipt[32];};
+_Static_assert(sizeof(struct event)==64,"ABI");
+static void fail(void){fputs("BLOCKED: local evidence or media invalid\n",stderr);exit(23);}
+static uint64_t load64(const void*p){uint64_t n;memcpy(&n,p,8);return n;}
+static uint32_t load32(const void*p){uint32_t n;memcpy(&n,p,4);return n;}
+static int zero(const void*p,size_t n){const unsigned char*q=p;while(n--)if(*q++)return 0;return 1;}
+static uint64_t num(const char*s){char*e;errno=0;unsigned long long n=strtoull(s,&e,10);if(errno||!*s||*e||*s=='-')fail();return n;}
+static uint64_t lookup(const char*s,const char**v,size_t n){for(size_t i=0;i<n;i++)if(!strcmp(s,v[i]))return i;fail();return 0;}
+static void digest(const void*p,size_t n,unsigned char d[32]){if(!SHA256(p,n,d))fail();}
+static void eventid(uint64_t id,unsigned char d[32]){memset(d,0,32);memcpy(d,"LOCAL-PNAML-EVENT",17);memcpy(d+24,&id,8);}
+static void valid(const struct event*e){if(!e->id||e->op>=5||e->route>=2||e->result>255||zero(e->receipt,32))fail();}
+static void syncwrite(int fd,size_t off,size_t n){if(pwrite(fd,media+off,n,off)!=(ssize_t)n||fsync(fd))fail();}
+int main(int argc,char**argv){
+ if(argc<2)fail();const char*cmd=argv[1];int init=!strcmp(cmd,"init"),append=!strcmp(cmd,"append"),guide=!strcmp(cmd,"guide");
+ if((init&&argc!=2)||(append&&argc!=7)||(guide&&(argc!=3&&argc!=4))||(!init&&!append&&!guide))fail();
+ int fd=open("agent-observations.pns",O_NOFOLLOW|O_CLOEXEC|(init?(O_WRONLY|O_CREAT|O_EXCL):append?O_RDWR:O_RDONLY),0600);if(fd<0||flock(fd,LOCK_EX))fail();
+ if(init){if(!pnstore_format(media,sizeof media))fail();syncwrite(fd,0,sizeof media);return 0;}
+ struct stat st;if(fstat(fd,&st)||!S_ISREG(st.st_mode)||st.st_size!=sizeof media||pread(fd,media,sizeof media,0)!=sizeof media||!pnstore_verify_super(media,sizeof media))fail();
+ uint64_t g=pnstore_recover(media);if(g>15||(!g&&!zero(media+512,1024)))fail();
+ struct event events[15];
+ for(uint64_t i=1;i<=g;i++){
+  unsigned char*p=media+4096*i,d[32],id[32];if(!pnstore_validate_extent(media,4096*i)||load64(p+8)!=i||load64(p+16)!=i-1||load32(p+88)!=sizeof(struct event))fail();
+  memcpy(&events[i-1],p+96,sizeof(struct event));valid(&events[i-1]);digest(&events[i-1],sizeof(struct event),d);eventid(events[i-1].id,id);if(memcmp(p+24,id,32)||memcmp(p+56,d,32))fail();
+  for(uint64_t j=0;j<i-1;j++)if(events[j].id==events[i-1].id)fail();
+ }
+ if(guide){uint64_t op=lookup(argv[2],ops,5);int ignore=argc==4&&!strcmp(argv[3],"archive-only");if(argc==4&&!ignore)fail();double w[2]={0,0};unsigned n=0;
+  for(uint64_t i=0;i<g;i++)if(events[i].op==op){n++;if(!ignore)w[events[i].route]+=(events[i].result==0?.1:-.1);}
+  printf("ROUTE=%s OP=%s WEIGHTS=%.17g,%.17g MATCHED=%u GENERATION=%lu MODE=%s\n",routes[w[1]>w[0]],ops[op],w[0],w[1],n,(unsigned long)g,ignore?"archive-only":"guide");return 0;
+ }
+ struct event e={.id=num(argv[2]),.op=lookup(argv[3],ops,5),.route=lookup(argv[4],routes,2),.result=num(argv[5])};
+ if(strlen(argv[6])!=64)fail();for(int i=0;i<32;i++){char a=argv[6][2*i],b=argv[6][2*i+1];if(!((a>='0'&&a<='9')||(a>='a'&&a<='f'))||!((b>='0'&&b<='9')||(b>='a'&&b<='f')))fail();e.receipt[i]=(unsigned char)((a<='9'?a-'0':a-'a'+10)*16+(b<='9'?b-'0':b-'a'+10));}valid(&e);
+ for(uint64_t i=0;i<g;i++)if(events[i].id==e.id){if(memcmp(&e,&events[i],sizeof e))fail();puts("ALREADY_COMMITTED");return 0;}
+ if(g==15||!zero(media+4096*(g+1),4096))fail();unsigned char id[32],d[32];eventid(e.id,id);digest(&e,sizeof e,d);uint64_t res[3];prepare(media,id,d,&e,sizeof e,res);
+ if(res[0]!=g+1||res[1]!=4096*(g+1)||res[2]!=1)fail();syncwrite(fd,res[1],4096);if(pnstore_publish_head(media,res[0],res[1])!=res[0])fail();syncwrite(fd,(res[0]&1)?512:1024,512);printf("COMMITTED generation=%lu event=%lu\n",(unsigned long)res[0],(unsigned long)e.id);return 0;
+}
