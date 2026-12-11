@@ -1,0 +1,39 @@
+{
+  "schema": "PIP_HILBERT_PALACE_PNSTORE_LOCAL_RECEIPT_V0_1",
+  "date": "2026-12-11",
+  "parent": "9a1476ba3efe169709665322ffae17881625fb2c",
+  "scope": "clean native host build, isolated synthetic occurrence rows, process reopen",
+  "source_blobs": {
+    "fixture": "0f207ff205b970c5c9178d33788e2bb201c4f5e8",
+    "test": "774697dcce39ee838b93e67aa7420e8b7f040688",
+    "build": "f45b4329fcf18c8a65e308443eaea213171bc86b",
+    "pnstore_upstream": "e1df76a6adcda3e98234d23da76cec93ebff9f9c"
+  },
+  "counts": {
+    "groups_passed": 16,
+    "negative_passed": 12,
+    "generations": 15,
+    "phase_bytes_per_row": 288,
+    "metadata_bytes_per_row": 64,
+    "source_hash_checks": 14
+  },
+  "tests": {
+    "clean_rebuild": true,
+    "exact_phase_restore": true,
+    "exact_proposal_replay": true,
+    "matched_memory_intervention": true,
+    "zero_gain_control": true,
+    "committed_replay_unchanged": true,
+    "unpublished_tail_hidden": true,
+    "new_realized_fixture_occurrence": true,
+    "corruption_fallback": true,
+    "capacity_test": true
+  },
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "production_paux_authenticated": false,
+  "real_noema": false,
+  "canonical_admission": false,
+  "machine_reboot": false,
+  "ci": false
+}

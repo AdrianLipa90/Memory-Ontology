@@ -38,3 +38,7 @@ Example for same NOW=4 and object token 101: occurrence 0 has R=.865844434436911
 ## Remaining integration
 
 Bind actual registered KAKU/RADICAL and PNCS program units, source owner checkpoint plus occurrence provenance, actual native PNAML/PAUX/PNStore and resident query/ADMIT. Existing owner must commit realized events with actual source evidence; proposals and recall must never be appended as facts automatically. Provide Kepler–Collatz typed transitions, transport/holonomy and adaptive geometry through existing source operators. Validate restart, multi-event closed loop, real semantic recall, benchmarks against controls. Do not promote this finite local graph to a full program of the Palace or to canonical NOEMA. No license, CI or other repositories changed.
+
+## Isolated PNStore persistence witness
+
+[Native fixture adapter, pinned build and evidence](store/README.md). Existing PNStore media core persists and recovers exact synthetic Palace rows, with identical proposal replay after process reopen. Production PAUX authentication, resident ADMIT and restart remain open.
