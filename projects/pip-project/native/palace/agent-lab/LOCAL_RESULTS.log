@@ -1,0 +1,45 @@
+OBSERVED route=a-pnterm operation=path exit=0 evidence=c594a98326087d93fc3fa70b019c455b1a62c3e22eca117baf9e475f7a6ce7ff
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=0 GENERATION=0 MODE=guide
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+COMMITTED generation=1 event=1
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+COMMITTED generation=2 event=2
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=2 GENERATION=2 MODE=archive-only
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+ROUTE=b-direct OP=path WEIGHTS=-0.10000000000000001,0.10000000000000001 MATCHED=2 GENERATION=2 MODE=guide
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+ROUTE=a-pnterm OP=orbit WEIGHTS=0,0 MATCHED=0 GENERATION=2 MODE=guide
+ALREADY_COMMITTED
+BLOCKED: local evidence or media invalid
+OBSERVED route=a-pnterm operation=orbit exit=0 evidence=a8a359fe2298df2ee5dbc5d9921574c39ddc73a68fb84ad9eb3a2628813939a5
+EMPIRICAL=PASS BASELINE_FAIL=1 ARCHIVE_ONLY_FAIL=1 GUIDE_SUCCESS=1 RESTART=PASS SAME_RECEIPT=PASS SCOPE=PASS REPLAY=PASS CONFLICT=PASS IMMUTABLE=PASS
+OBSERVED route=a-pnterm operation=path exit=0 evidence=c594a98326087d93fc3fa70b019c455b1a62c3e22eca117baf9e475f7a6ce7ff
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=0 GENERATION=0 MODE=guide
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+COMMITTED generation=1 event=1
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+COMMITTED generation=2 event=2
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=2 GENERATION=2 MODE=archive-only
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+ROUTE=b-direct OP=path WEIGHTS=-0.10000000000000001,0.10000000000000001 MATCHED=2 GENERATION=2 MODE=guide
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+ROUTE=a-pnterm OP=orbit WEIGHTS=0,0 MATCHED=0 GENERATION=2 MODE=guide
+ALREADY_COMMITTED
+BLOCKED: local evidence or media invalid
+OBSERVED route=a-pnterm operation=orbit exit=0 evidence=a8a359fe2298df2ee5dbc5d9921574c39ddc73a68fb84ad9eb3a2628813939a5
+EMPIRICAL=PASS BASELINE_FAIL=1 ARCHIVE_ONLY_FAIL=1 GUIDE_SUCCESS=1 RESTART=PASS SAME_RECEIPT=PASS SCOPE=PASS REPLAY=PASS CONFLICT=PASS IMMUTABLE=PASS
+OBSERVED route=a-pnterm operation=path exit=0 evidence=c594a98326087d93fc3fa70b019c455b1a62c3e22eca117baf9e475f7a6ce7ff
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=0 GENERATION=0 MODE=guide
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+COMMITTED generation=1 event=1
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+COMMITTED generation=2 event=2
+ROUTE=a-pnterm OP=path WEIGHTS=0,0 MATCHED=2 GENERATION=2 MODE=archive-only
+OBSERVED route=a-pnterm operation=path exit=1 evidence=55f6ae6a17a6c7f405b95d148c79db8ea8705cf91bc41895838d2bd7e3b00833
+ROUTE=b-direct OP=path WEIGHTS=-0.10000000000000001,0.10000000000000001 MATCHED=2 GENERATION=2 MODE=guide
+OBSERVED route=b-direct operation=path exit=0 evidence=08788591349342b7edd7a6848409b64ecc6eda81cc8c0e731b960ee10b270497
+ROUTE=a-pnterm OP=orbit WEIGHTS=0,0 MATCHED=0 GENERATION=2 MODE=guide
+ALREADY_COMMITTED
+BLOCKED: local evidence or media invalid
+OBSERVED route=a-pnterm operation=orbit exit=0 evidence=a8a359fe2298df2ee5dbc5d9921574c39ddc73a68fb84ad9eb3a2628813939a5
+EMPIRICAL=PASS BASELINE_FAIL=1 ARCHIVE_ONLY_FAIL=1 GUIDE_SUCCESS=1 RESTART=PASS SAME_RECEIPT=PASS SCOPE=PASS REPLAY=PASS CONFLICT=PASS IMMUTABLE=PASS
