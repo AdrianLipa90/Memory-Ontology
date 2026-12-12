@@ -46,3 +46,7 @@ Bind actual registered KAKU/RADICAL and PNCS program units, source owner checkpo
 ## Native path and holonomy witness
 
 [Path source, build and evidence](path/README.md). Native retained shortened Collatz history and 36D Bargmann loop measurement, with exact recomputation after PNStore fixture restore. No causal identification between the two readouts or full Kepler orbital binding. No Python/JS runtime.
+
+## Kepler orbital proposal — fixed 18+18 sector
+
+[Native orbital source and conformance](orbit/README.md). Same-process 36D proposal -> exact declared sector -> FS displacement -> fixture event kick -> Kepler Verlet. Synthetic event flag only, no endogenous return or production admission.

@@ -1,0 +1,15 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Explicit 18+18 source sector; proposal is not a realized event.
+OP SNAP SOURCE hotel.snapshot
+OP EVENT SOURCE owner.fixture_event
+OP ORBIT SOURCE orbit.initial_conditions
+OP PROPOSAL TRANSFORM SNAP hotel.projective_memory_proposal36
+OP SECTOR TRANSFORM PROPOSAL orbital.equal_amplitude_18_18
+OP DM TRANSFORM SECTOR orbital.fs_displacement_north
+OP KICK_ARGS COMPOSITION ORBIT EVENT DM
+OP KICK TRANSFORM KICK_ARGS orbital.verified_event_kick
+OP NEXT TRANSFORM KICK orbital.kepler_velocity_verlet
+OP VIEW COMPOSITION PROPOSAL SECTOR DM KICK NEXT
+EMIT VIEW
