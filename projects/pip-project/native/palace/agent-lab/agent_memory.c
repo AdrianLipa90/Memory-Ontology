@@ -31,8 +31,8 @@ static void eventid(uint64_t id,unsigned char d[32]){memset(d,0,32);memcpy(d,"LO
 static void valid(const struct event*e){if(!e->id||e->op>=5||e->route>=2||e->result>255||zero(e->receipt,32))fail();}
 static void syncwrite(int fd,size_t off,size_t n){if(pwrite(fd,media+off,n,off)!=(ssize_t)n||fsync(fd))fail();}
 int main(int argc,char**argv){
- if(argc<2)fail();const char*cmd=argv[1];int init=!strcmp(cmd,"init"),append=!strcmp(cmd,"append"),guide=!strcmp(cmd,"guide"),review=!strcmp(cmd,"review");
- if((init&&argc!=2)||(append&&argc!=7)||(guide&&(argc!=3&&argc!=4))||(review&&argc!=5)||(!init&&!append&&!guide&&!review))fail();
+ if(argc<2)fail();const char*cmd=argv[1];int init=!strcmp(cmd,"init"),append=!strcmp(cmd,"append"),guide=!strcmp(cmd,"guide"),review=!strcmp(cmd,"review"),foresight=!strcmp(cmd,"foresight");
+ if((init&&argc!=2)||(append&&argc!=7)||(guide&&(argc!=3&&argc!=4))||(review&&argc!=5)||(foresight&&argc!=15)||(!init&&!append&&!guide&&!review&&!foresight))fail();
  int fd=open("agent-observations.pns",O_NOFOLLOW|O_CLOEXEC|(init?(O_WRONLY|O_CREAT|O_EXCL):append?O_RDWR:O_RDONLY),0600);if(fd<0||flock(fd,LOCK_EX))fail();
  if(init){if(!pnstore_format(media,sizeof media))fail();syncwrite(fd,0,sizeof media);return 0;}
  struct stat st;if(fstat(fd,&st)||!S_ISREG(st.st_mode)||st.st_size!=sizeof media||pread(fd,media,sizeof media,0)!=sizeof media||!pnstore_verify_super(media,sizeof media))fail();
@@ -61,6 +61,40 @@ int main(int argc,char**argv){
    candidate=routes[alternate];decision=risk?"HOLD_PROBE":"PROPOSE_PROBE";
   }
   printf("WISDOM=%s GUIDE=%s CANDIDATE=%s OP=%s CLUE=%s RISK=%s SCORE=%d,%d GENERATION=%lu WRITE=NONE\n",decision,routes[preferred],candidate,ops[op],clues[clue],risks[risk],score[0],score[1],(unsigned long)g);
+  return 0;
+ }
+ /* FORESIGHT: bounded robust projection of caller-supplied future vectors.
+  * All quantities are integer utility units (0..100); never observations.
+  * Candidate = progress lower/upper, cost upper, risk upper, reversibility.
+  * Unknown inputs disqualify a candidate, not the other independent route. */
+ if(foresight){
+  uint64_t op=lookup(argv[2],ops,5),budget=num(argv[3]),riskcap=num(argv[4]);
+  if(budget>100||riskcap>100)fail();
+  int score[2]={0,0},eligible[2]={0,0},known[2]={0,0},lower[2]={0,0},upper[2]={0,0};
+  const char *why[2]={"UNKNOWN","UNKNOWN"};
+  for(uint64_t i=0;i<g;i++)if(events[i].op==op)score[events[i].route]+=events[i].result==0?1:-1;
+  /* Each route: low high cost risk reversible (0/1). '-' denotes unknown. */
+  for(int r=0;r<2;r++){
+   int k=5+r*5,unknown=0;uint64_t v[5]={0};
+   for(int j=0;j<5;j++){if(!strcmp(argv[k+j],"-")){unknown=1;continue;}v[j]=num(argv[k+j]);if(v[j]>(j==4?1:100))fail();}
+   if(unknown)continue;
+   if(v[0]>v[1])fail();
+   known[r]=1;lower[r]=(int)v[0]-(int)v[2];upper[r]=(int)v[1];
+   if(v[2]>budget){why[r]="OVER_BUDGET";continue;}
+   if(v[3]>riskcap){why[r]="OVER_RISK";continue;}
+   if(!v[4]){why[r]="IRREVERSIBLE";continue;}
+   if(lower[r]<=0){why[r]="NO_ROBUST_GAIN";continue;}
+   eligible[r]=1;why[r]="ELIGIBLE";
+  }
+  int preferred=score[1]>score[0],selected=-1;
+  if(eligible[0]&&eligible[1]){
+   if(lower[0]>upper[1])selected=0;
+   else if(lower[1]>upper[0])selected=1;
+   else if(lower[0]==upper[0]&&lower[1]==upper[1]&&lower[0]==lower[1])selected=preferred;
+  }else if(eligible[0])selected=0;else if(eligible[1])selected=1;
+  const char *decision=selected>=0?"PROPOSE_ROUTE":eligible[0]&&eligible[1]?"PROPOSE_EVIDENCE_CHECK":"HOLD";
+  char interval[2][32];for(int r=0;r<2;r++){if(known[r])snprintf(interval[r],sizeof interval[r],"%d:%d",lower[r],upper[r]);else strcpy(interval[r],"UNKNOWN");}
+  printf("FORESIGHT=%s ROUTE=%s GUIDE=%s OP=%s A=%s B=%s NET=%s,%s GENERATION=%lu STATUS=HYPOTHESIS WRITE=NONE\n",decision,selected>=0?routes[selected]:"none",routes[preferred],ops[op],why[0],why[1],interval[0],interval[1],(unsigned long)g);
   return 0;
  }
  if(guide){uint64_t op=lookup(argv[2],ops,5);int ignore=argc==4&&!strcmp(argv[3],"archive-only");if(argc==4&&!ignore)fail();double w[2]={0,0};unsigned n=0;
