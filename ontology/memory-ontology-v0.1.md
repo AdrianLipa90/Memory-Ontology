@@ -143,3 +143,7 @@ The precise equivalence relation is domain-dependent and remains an open item fo
 ## Additive research cross-reference — 2026-12-11
 
 See [algebraic-phase, adelic and causal-history feedback v0.1](../formalism/algebraic-phase-adelic-history-feedback-v0.1.md). Existing definitions, identities and runtime authority remain unchanged; the new feedback is a tested offline candidate, with native source bindings still unverified.
+
+## Proposed REVIEW operator — 2026-12-12
+
+See [evidence-sensitive reconsideration v0.1](../formalism/wisdom-review-v0.1.md). Native bounded witness; no change to existing owner authority or production admission.
