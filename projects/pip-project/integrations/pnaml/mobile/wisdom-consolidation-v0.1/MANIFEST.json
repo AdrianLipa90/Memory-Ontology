@@ -1,0 +1,17 @@
+{
+  "schema": "NOEMA_WISDOM_PUBLIC_SOURCE_V01",
+  "native_source_git_blob": "5381dbbe95048296a4ac4469e6d6c422b6e71baa",
+  "files": {
+    "README.md": "04b61c36fa489d2aaffe91c258ece912d9f1c42c0bbbf7ce3ff8c007adbeb7b1",
+    "consolidate.py": "1c25d2b9ef7bc5224b075249ca47170290f312d5e7fdc30440d4ed3c5f1d2758",
+    "continuity.py": "4907789624b9acfdf4b96b6c3d09c85b517c1c213129b941ce393af349f4c139",
+    "native-port/rdssg_host_port.c": "d31b290fd6701917058605cc1dcfce2b2c248e15b1cf2662c70b2be2dab09efa",
+    "rdss_sector.py": "91cc2aed5671af765683804ec05aa968f0000217896aa7f771bea6807c493bde",
+    "review/library-sequence.mjs": "feb6ab552a86f5c6f333ebd30858914c9899446664c5618608e2587a9d491e65",
+    "review/mcp-library-port.mjs": "48a63975fe70db08d376cc5587d02f84e82d364ee2b28af1582c25de60c68418",
+    "review/run-host-check.mjs": "047b362c8c079b6df4a1f098f16108670405a4077c58d6186d58242a8e83eb5d",
+    "review/test-library-review.mjs": "95113afc1c03773461d6dc9fb27b79eca51e252b0c68319d431f81420e7b5eb1",
+    "test_consolidation.py": "8e47b29521a7ff6ef0bc8375c86d9a42732d072610ea0db3455cf78c5459b8ac",
+    "test_continuity.py": "90271e17e3606a3320262251347318b7e806fae209b53fa29e6f6e76de79ba71"
+  }
+}
