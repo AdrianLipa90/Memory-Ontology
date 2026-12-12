@@ -1,0 +1,47 @@
+{
+  "schema": "PIP_HILBERT_PALACE_ORBIT_LOCAL_RECEIPT_V0_1",
+  "date": "2026-12-11",
+  "parent": "a7bd51b4c1614827300a70e098d8a6357be916ae",
+  "source_blobs": {
+    "palace_orbit_native.S": "31187b70c709cdddb6bd65659c4236f69f449947",
+    "PIP_HILBERT_PALACE_ORBIT_V0_1.pnv": "b2caf3c7304a2ae624cd150b66c19a8d54ee669e",
+    "orbit_fixture.S": "c0dcaa7797d4e46018afc7065559d3c8aaf8e2b5",
+    "test_orbit.sh": "53403739b78119408d1511ebdd3c5cb0ccf1ea37",
+    "build_orbit.sh": "88e87184cc5a4530adefc2758935bb08d10fd166",
+    "test_kepler_return.sh": "fd5e9017b9a2cbdfb89240dc0c6856d8d0d63d4e"
+  },
+  "source_checks": 27,
+  "build_exit": 0,
+  "counts": {
+    "orbit": 36,
+    "memory_interventions": 6,
+    "zero_gain": 6,
+    "unverified_event": 6,
+    "refinement": 4,
+    "negative": 7,
+    "kepler_return": 36,
+    "return_refinement": 12
+  },
+  "pnstore_replay": true,
+  "previous_regressions": true,
+  "scope": "local synthetic 18+18 sector, in-process proposal and normalized Kepler model",
+  "runtime_libraries": [
+    "libc.so.6",
+    "libm.so.6"
+  ],
+  "python_runtime": false,
+  "javascript_runtime": false,
+  "real_event_verification": false,
+  "endogenous_return": false,
+  "production_paux": false,
+  "live": false,
+  "ci": false,
+  "return_max_fine_closure_error": 0.000006969683174207532,
+  "analytic_period_examples": {
+    "target0": 4.246658343650809,
+    "target2": 4.245448003094188,
+    "gain": 0.1,
+    "verified_fixture": true
+  },
+  "return_event_admitted": false
+}
