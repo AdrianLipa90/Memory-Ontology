@@ -310,3 +310,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ## Hilbert Reception Operator — HRO v0.1 (2026-12-18)
 
 [Formal contract](formalism/hilbert-reception-operator-v0.1.md) · [reference kernel](engines/hilbert_reception_operator.py) · [tests](tests/test_hilbert_reception_operator.py). Optional reversible radial/phase chart for nonzero states at the existing Hotel reception. Preserves the occurrence, full phase and relative amplitudes; projective FS readout remains a separate quotient. Core ontology and native Hotel producer unchanged.
+
+
+### HRO v0.2 — Euler–Bombelli lift
+
+[Contract and local validation](formalism/hilbert-reception-euler-lift-v0.2.md) · [reference kernel](engines/hilbert_euler_lift.py) · [tests](tests/test_hilbert_euler_lift.py). Exact rational phase-lift reconstruction with retained branch tags; 11/11 isolated tests. Native admission remains open.
