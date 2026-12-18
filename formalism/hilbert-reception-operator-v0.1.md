@@ -27,3 +27,8 @@ HRO is a normalization/coordinate map, not a physical energy operator. It cannot
     python -m unittest discover -s tests -p 'test_hilbert_reception_operator.py' -v
 
 [Reference implementation](../engines/hilbert_reception_operator.py) · [Tests](../tests/test_hilbert_reception_operator.py). No native PNV/PNAML writer or live Hotel integration is claimed by this reference.
+
+
+## Additive Euler–Bombelli extension
+
+[HRO v0.2](hilbert-reception-euler-lift-v0.2.md) defines the exact tagged phase-root lift, 2π/4π representation, and no-go conditions. The radial split above remains unchanged.
