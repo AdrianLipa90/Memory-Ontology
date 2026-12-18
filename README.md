@@ -305,3 +305,8 @@ The finite six-qubit-per-room projection is an optional representation under the
 ### MEFE v0.9 — phase dynamics and scalarization threshold
 
 [Linear spectrum, time-domain response and fixed-background pitchfork](formalism/rdss-memory-einstein-field-equations-v0.9.md). Known scalarization threshold recovered; two reflection-related static scalar branches and nonnegative scalar perturbation form on fixed Schwarzschild. Candidate memory bit only: preparation, retention and coupled metric stability remain open; metric need not distinguish reflected phases. No empirical calibration or native execution.
+
+
+## Hilbert Reception Operator — HRO v0.1 (2026-12-18)
+
+[Formal contract](formalism/hilbert-reception-operator-v0.1.md) · [reference kernel](engines/hilbert_reception_operator.py) · [tests](tests/test_hilbert_reception_operator.py). Optional reversible radial/phase chart for nonzero states at the existing Hotel reception. Preserves the occurrence, full phase and relative amplitudes; projective FS readout remains a separate quotient. Core ontology and native Hotel producer unchanged.
