@@ -57,3 +57,8 @@ Original QOrbital donor tested with 128 active rooms across a billion-slot addre
 ## Hilbert Reception Operator — HRO v0.1
 
 [Reception representation contract](../../formalism/hilbert-reception-operator-v0.1.md). Optional radial/phase decomposition of an existing occurrence; no new Hotel, identity, clock, native admission guard or storage owner.
+
+
+### HRO v0.2 — Euler–Bombelli lift
+
+[Reception phase-lift extension](../../formalism/hilbert-reception-euler-lift-v0.2.md) represents the existing half-time/full-time phase return without changing the native clock, owner or occurrence history.
