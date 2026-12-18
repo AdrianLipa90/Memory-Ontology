@@ -52,3 +52,8 @@ Status: source-index integration. The original archive remains in the author's L
 [Contract and source mapping](PIP_QORBITAL_SELECTED_CLUSTER_V0_1.md) · [native projection candidate](native/PIP_QORBITAL_SELECTED_CLUSTER_V0_1.pnv) · [lineage observation witness](native/PIP_QORBITAL_LINEAGE_WITNESS_V0_1.pnv) · [executed numerical receipt](benchmarks/PIP_QORBITAL_NUMERICAL_RECEIPT_V0_1.json).
 
 Original QOrbital donor tested with 128 active rooms across a billion-slot address space (six billion logical qubit addresses), 16 disjoint inter-room CNOTs and independent local dense reference. Selected-phase representation only; no semantic-edge-to-CNOT equivalence, no new Hotel, runtime, or transport. Native transform admission, interpreter execution and PNAML producer/receiver binding remain OPEN. Canonical address, full PAUX, winding and occurrence lineage are preserved by the contract, not replaced by the computational slot.
+
+
+## Hilbert Reception Operator — HRO v0.1
+
+[Reception representation contract](../../formalism/hilbert-reception-operator-v0.1.md). Optional radial/phase decomposition of an existing occurrence; no new Hotel, identity, clock, native admission guard or storage owner.
